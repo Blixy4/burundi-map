@@ -42,6 +42,55 @@ The `boundary` in this example is shortened.
 
 Boundaries are simplified for display. Do not use them for surveying or legal purposes.
 
+## Use the data
+
+The files are public. You can read them straight from GitHub, with no key or sign-up. Replace `burundi-geo.json` with `water.json` or `roads.json` for the other files.
+
+```
+https://raw.githubusercontent.com/Blixy4/burundi-map/main/burundi-geo.json
+```
+
+Download the file:
+
+```
+curl -O https://raw.githubusercontent.com/Blixy4/burundi-map/main/burundi-geo.json
+```
+
+List the provinces with their 2024 population (Python):
+
+```python
+import json, urllib.request
+
+url = "https://raw.githubusercontent.com/Blixy4/burundi-map/main/burundi-geo.json"
+data = json.load(urllib.request.urlopen(url))
+
+for p in data["provinces"]:
+    print(p["name"], p["stats"]["population"]["value"])
+```
+
+List the communes of one province (PowerShell):
+
+```powershell
+$d = Invoke-RestMethod https://raw.githubusercontent.com/Blixy4/burundi-map/main/burundi-geo.json
+($d.provinces | Where-Object name -eq "Gitega").communes.name
+```
+
+List the provinces with `jq`:
+
+```
+curl -s https://raw.githubusercontent.com/Blixy4/burundi-map/main/burundi-geo.json | jq '.provinces[].name'
+```
+
+In JavaScript:
+
+```js
+const url = "https://raw.githubusercontent.com/Blixy4/burundi-map/main/burundi-geo.json";
+const data = await (await fetch(url)).json();
+console.log(data.provinces.map(p => p.name));
+```
+
+If you use the data, please credit it as described under [Licences](#licences).
+
 ## Map layers
 
 Both layers are off by default. Tick their boxes to show them.
