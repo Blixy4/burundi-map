@@ -1,0 +1,3 @@
+#!/bin/sh
+# Run burundi.py from any folder. Put this file (or a link to it) on your PATH.
+exec python3 "$(dirname "$(readlink -f "$0")")/burundi.py" "$@"

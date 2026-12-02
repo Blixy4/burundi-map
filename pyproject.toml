@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "burundi-m"
+version = "1.0.0"
+description = "Burundi provinces, communes, zones, collines and quartiers: find a place by name or GPS position."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "CC-BY-3.0-IGO" }
+authors = [{ name = "Blixy4" }]
+keywords = ["Burundi", "administrative boundaries", "geojson", "gis"]
+
+[project.urls]
+Homepage = "https://github.com/Blixy4/burundi-map"
+Map = "https://blixy4.github.io/burundi-map/"
+
+[project.scripts]
+burundi-m = "burundi:main"
+
+[tool.setuptools]
+py-modules = ["burundi"]

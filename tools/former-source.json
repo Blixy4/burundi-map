@@ -1,0 +1,1320 @@
+{
+ "source": "Burundi administrative boundaries (2016), via HDX",
+ "method": "share is the part of the former area inside the present commune, computed from the boundaries; overlaps under 5% are left out",
+ "former_provinces": [
+  {
+   "name": "Bubanza"
+  },
+  {
+   "name": "Bujumbura Mairie"
+  },
+  {
+   "name": "Bujumbura Rural"
+  },
+  {
+   "name": "Bururi"
+  },
+  {
+   "name": "Cankuzo"
+  },
+  {
+   "name": "Cibitoke"
+  },
+  {
+   "name": "Gitega"
+  },
+  {
+   "name": "Karuzi"
+  },
+  {
+   "name": "Kayanza"
+  },
+  {
+   "name": "Kirundo"
+  },
+  {
+   "name": "Makamba"
+  },
+  {
+   "name": "Muramvya"
+  },
+  {
+   "name": "Muyinga"
+  },
+  {
+   "name": "Mwaro"
+  },
+  {
+   "name": "Ngozi"
+  },
+  {
+   "name": "Rumonge"
+  },
+  {
+   "name": "Rutana"
+  },
+  {
+   "name": "Ruyigi"
+  }
+ ],
+ "former_communes": [
+  {
+   "name": "Bisoro",
+   "province": "Mwaro",
+   "now": [
+    {
+     "commune": "GT-C07",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Bubanza",
+   "province": "Bubanza",
+   "now": [
+    {
+     "commune": "BJ-C01",
+     "share": 0.973
+    }
+   ]
+  },
+  {
+   "name": "Bugabira",
+   "province": "Kirundo",
+   "now": [
+    {
+     "commune": "BT-C04",
+     "share": 0.994
+    }
+   ]
+  },
+  {
+   "name": "Buganda",
+   "province": "Cibitoke",
+   "now": [
+    {
+     "commune": "BJ-C02",
+     "share": 0.907
+    },
+    {
+     "commune": "BJ-C03",
+     "share": 0.079
+    }
+   ]
+  },
+  {
+   "name": "Bugarama",
+   "province": "Rumonge",
+   "now": [
+    {
+     "commune": "BJ-C08",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Bugendana",
+   "province": "Gitega",
+   "now": [
+    {
+     "commune": "GT-C01",
+     "share": 0.994
+    }
+   ]
+  },
+  {
+   "name": "Bugenyuzi",
+   "province": "Karuzi",
+   "now": [
+    {
+     "commune": "GT-C04",
+     "share": 0.739
+    },
+    {
+     "commune": "GT-C09",
+     "share": 0.261
+    }
+   ]
+  },
+  {
+   "name": "Buhiga",
+   "province": "Karuzi",
+   "now": [
+    {
+     "commune": "GT-C04",
+     "share": 0.983
+    }
+   ]
+  },
+  {
+   "name": "Buhinyuza",
+   "province": "Muyinga",
+   "now": [
+    {
+     "commune": "BH-C06",
+     "share": 0.998
+    }
+   ]
+  },
+  {
+   "name": "Bukemba",
+   "province": "Rutana",
+   "now": [
+    {
+     "commune": "BR-C07",
+     "share": 0.996
+    }
+   ]
+  },
+  {
+   "name": "Bukeye",
+   "province": "Muramvya",
+   "now": [
+    {
+     "commune": "BT-C05",
+     "share": 0.616
+    },
+    {
+     "commune": "GT-C06",
+     "share": 0.382
+    }
+   ]
+  },
+  {
+   "name": "Bukinanyana",
+   "province": "Cibitoke",
+   "now": [
+    {
+     "commune": "BJ-C02",
+     "share": 0.998
+    }
+   ]
+  },
+  {
+   "name": "Bukirasazi",
+   "province": "Gitega",
+   "now": [
+    {
+     "commune": "GT-C02",
+     "share": 0.989
+    }
+   ]
+  },
+  {
+   "name": "Burambi",
+   "province": "Rumonge",
+   "now": [
+    {
+     "commune": "BR-C06",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Buraza",
+   "province": "Gitega",
+   "now": [
+    {
+     "commune": "GT-C02",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Bururi",
+   "province": "Bururi",
+   "now": [
+    {
+     "commune": "BR-C01",
+     "share": 0.994
+    }
+   ]
+  },
+  {
+   "name": "Busiga",
+   "province": "Ngozi",
+   "now": [
+    {
+     "commune": "BT-C07",
+     "share": 0.57
+    },
+    {
+     "commune": "BT-C02",
+     "share": 0.421
+    }
+   ]
+  },
+  {
+   "name": "Busoni",
+   "province": "Kirundo",
+   "now": [
+    {
+     "commune": "BT-C01",
+     "share": 0.997
+    }
+   ]
+  },
+  {
+   "name": "Butaganzwa",
+   "province": "Kayanza",
+   "now": [
+    {
+     "commune": "BT-C05",
+     "share": 0.995
+    }
+   ]
+  },
+  {
+   "name": "Butaganzwa",
+   "province": "Ruyigi",
+   "now": [
+    {
+     "commune": "BH-C01",
+     "share": 0.969
+    }
+   ]
+  },
+  {
+   "name": "Butezi",
+   "province": "Ruyigi",
+   "now": [
+    {
+     "commune": "BH-C07",
+     "share": 0.996
+    }
+   ]
+  },
+  {
+   "name": "Butihinda",
+   "province": "Muyinga",
+   "now": [
+    {
+     "commune": "BH-C02",
+     "share": 0.989
+    }
+   ]
+  },
+  {
+   "name": "Buyengero",
+   "province": "Rumonge",
+   "now": [
+    {
+     "commune": "BR-C06",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Bwambarangwe",
+   "province": "Kirundo",
+   "now": [
+    {
+     "commune": "BT-C01",
+     "share": 0.997
+    }
+   ]
+  },
+  {
+   "name": "Bweru",
+   "province": "Ruyigi",
+   "now": [
+    {
+     "commune": "BH-C07",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Cankuzo",
+   "province": "Cankuzo",
+   "now": [
+    {
+     "commune": "BH-C03",
+     "share": 0.902
+    },
+    {
+     "commune": "BH-C07",
+     "share": 0.07
+    }
+   ]
+  },
+  {
+   "name": "Cendajuru",
+   "province": "Cankuzo",
+   "now": [
+    {
+     "commune": "BH-C04",
+     "share": 0.937
+    },
+    {
+     "commune": "BH-C03",
+     "share": 0.052
+    }
+   ]
+  },
+  {
+   "name": "Gahombo",
+   "province": "Kayanza",
+   "now": [
+    {
+     "commune": "BT-C06",
+     "share": 0.99
+    }
+   ]
+  },
+  {
+   "name": "Gashikanwa",
+   "province": "Ngozi",
+   "now": [
+    {
+     "commune": "BT-C08",
+     "share": 0.957
+    }
+   ]
+  },
+  {
+   "name": "Gashoho",
+   "province": "Muyinga",
+   "now": [
+    {
+     "commune": "BH-C02",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Gasorwe",
+   "province": "Muyinga",
+   "now": [
+    {
+     "commune": "BH-C06",
+     "share": 0.992
+    }
+   ]
+  },
+  {
+   "name": "Gatara",
+   "province": "Kayanza",
+   "now": [
+    {
+     "commune": "BT-C05",
+     "share": 0.991
+    }
+   ]
+  },
+  {
+   "name": "Gihanga",
+   "province": "Bubanza",
+   "now": [
+    {
+     "commune": "BJ-C05",
+     "share": 0.98
+    }
+   ]
+  },
+  {
+   "name": "Giharo",
+   "province": "Rutana",
+   "now": [
+    {
+     "commune": "BR-C04",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Giheta",
+   "province": "Gitega",
+   "now": [
+    {
+     "commune": "GT-C03",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Gihogazi",
+   "province": "Karuzi",
+   "now": [
+    {
+     "commune": "GT-C09",
+     "share": 0.986
+    }
+   ]
+  },
+  {
+   "name": "Gisagara",
+   "province": "Cankuzo",
+   "now": [
+    {
+     "commune": "BH-C04",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Gishubi",
+   "province": "Gitega",
+   "now": [
+    {
+     "commune": "GT-C02",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Gisozi",
+   "province": "Mwaro",
+   "now": [
+    {
+     "commune": "GT-C07",
+     "share": 0.987
+    }
+   ]
+  },
+  {
+   "name": "Gisuru",
+   "province": "Ruyigi",
+   "now": [
+    {
+     "commune": "BH-C05",
+     "share": 0.972
+    }
+   ]
+  },
+  {
+   "name": "Gitanga",
+   "province": "Rutana",
+   "now": [
+    {
+     "commune": "BR-C07",
+     "share": 0.998
+    }
+   ]
+  },
+  {
+   "name": "Gitaramuka",
+   "province": "Karuzi",
+   "now": [
+    {
+     "commune": "GT-C04",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "name": "Gitega",
+   "province": "Gitega",
+   "now": [
+    {
+     "commune": "GT-C03",
+     "share": 0.99
+    }
+   ]
+  },
+  {
+   "name": "Giteranyi",
+   "province": "Muyinga",
+   "now": [
+    {
+     "commune": "BH-C02",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Gitobe",
+   "province": "Kirundo",
+   "now": [
+    {
+     "commune": "BT-C01",
+     "share": 0.995
+    }
+   ]
+  },
+  {
+   "name": "Isale",
+   "province": "Bujumbura Rural",
+   "now": [
+    {
+     "commune": "BJ-C10",
+     "share": 0.512
+    },
+    {
+     "commune": "BJ-C04",
+     "share": 0.473
+    }
+   ]
+  },
+  {
+   "name": "Itaba",
+   "province": "Gitega",
+   "now": [
+    {
+     "commune": "GT-C03",
+     "share": 0.98
+    }
+   ]
+  },
+  {
+   "name": "Kabarore",
+   "province": "Kayanza",
+   "now": [
+    {
+     "commune": "BT-C02",
+     "share": 0.979
+    }
+   ]
+  },
+  {
+   "name": "Kabezi",
+   "province": "Bujumbura Rural",
+   "now": [
+    {
+     "commune": "BJ-C06",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "name": "Kanyosha",
+   "province": "Bujumbura Rural",
+   "now": [
+    {
+     "commune": "BJ-C06",
+     "share": 0.638
+    },
+    {
+     "commune": "BJ-C09",
+     "share": 0.221
+    },
+    {
+     "commune": "BJ-C11",
+     "share": 0.133
+    }
+   ]
+  },
+  {
+   "name": "Kayanza",
+   "province": "Kayanza",
+   "now": [
+    {
+     "commune": "BT-C02",
+     "share": 0.989
+    }
+   ]
+  },
+  {
+   "name": "Kayogoro",
+   "province": "Makamba",
+   "now": [
+    {
+     "commune": "BR-C02",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Kayokwe",
+   "province": "Mwaro",
+   "now": [
+    {
+     "commune": "GT-C07",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Kibago",
+   "province": "Makamba",
+   "now": [
+    {
+     "commune": "BR-C02",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Kigamba",
+   "province": "Cankuzo",
+   "now": [
+    {
+     "commune": "BH-C03",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Kiganda",
+   "province": "Muramvya",
+   "now": [
+    {
+     "commune": "GT-C05",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Kinyinya",
+   "province": "Ruyigi",
+   "now": [
+    {
+     "commune": "BH-C05",
+     "share": 0.976
+    }
+   ]
+  },
+  {
+   "name": "Kiremba",
+   "province": "Ngozi",
+   "now": [
+    {
+     "commune": "BT-C03",
+     "share": 0.971
+    }
+   ]
+  },
+  {
+   "name": "Kirundo",
+   "province": "Kirundo",
+   "now": [
+    {
+     "commune": "BT-C04",
+     "share": 0.996
+    }
+   ]
+  },
+  {
+   "name": "Mabanda",
+   "province": "Makamba",
+   "now": [
+    {
+     "commune": "BR-C05",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Mabayi",
+   "province": "Cibitoke",
+   "now": [
+    {
+     "commune": "BJ-C07",
+     "share": 0.992
+    }
+   ]
+  },
+  {
+   "name": "Makamba",
+   "province": "Makamba",
+   "now": [
+    {
+     "commune": "BR-C02",
+     "share": 0.976
+    }
+   ]
+  },
+  {
+   "name": "Makebuko",
+   "province": "Gitega",
+   "now": [
+    {
+     "commune": "GT-C03",
+     "share": 0.996
+    }
+   ]
+  },
+  {
+   "name": "Marangara",
+   "province": "Ngozi",
+   "now": [
+    {
+     "commune": "BT-C03",
+     "share": 0.985
+    }
+   ]
+  },
+  {
+   "name": "Matana",
+   "province": "Bururi",
+   "now": [
+    {
+     "commune": "BR-C03",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "name": "Matongo",
+   "province": "Kayanza",
+   "now": [
+    {
+     "commune": "BT-C05",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Mbuye",
+   "province": "Muramvya",
+   "now": [
+    {
+     "commune": "GT-C05",
+     "share": 0.566
+    },
+    {
+     "commune": "GT-C06",
+     "share": 0.426
+    }
+   ]
+  },
+  {
+   "name": "Mishiha",
+   "province": "Cankuzo",
+   "now": [
+    {
+     "commune": "BH-C04",
+     "share": 0.969
+    }
+   ]
+  },
+  {
+   "name": "Mpanda",
+   "province": "Bubanza",
+   "now": [
+    {
+     "commune": "BJ-C05",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Mpinga-Kayove",
+   "province": "Rutana",
+   "now": [
+    {
+     "commune": "BR-C04",
+     "share": 0.998
+    }
+   ]
+  },
+  {
+   "name": "Mubimbi",
+   "province": "Bujumbura Rural",
+   "now": [
+    {
+     "commune": "BJ-C04",
+     "share": 0.979
+    }
+   ]
+  },
+  {
+   "name": "Mugamba",
+   "province": "Bururi",
+   "now": [
+    {
+     "commune": "BR-C03",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Mugina",
+   "province": "Cibitoke",
+   "now": [
+    {
+     "commune": "BJ-C07",
+     "share": 0.985
+    }
+   ]
+  },
+  {
+   "name": "Mugongomanga",
+   "province": "Bujumbura Rural",
+   "now": [
+    {
+     "commune": "BJ-C11",
+     "share": 0.826
+    },
+    {
+     "commune": "BJ-C04",
+     "share": 0.173
+    }
+   ]
+  },
+  {
+   "name": "Muha",
+   "province": "Bujumbura Mairie",
+   "now": [
+    {
+     "commune": "BJ-C06",
+     "share": 0.995
+    }
+   ]
+  },
+  {
+   "name": "Muhanga",
+   "province": "Kayanza",
+   "now": [
+    {
+     "commune": "BT-C06",
+     "share": 0.991
+    }
+   ]
+  },
+  {
+   "name": "Muhuta",
+   "province": "Rumonge",
+   "now": [
+    {
+     "commune": "BJ-C08",
+     "share": 0.978
+    }
+   ]
+  },
+  {
+   "name": "Mukaza",
+   "province": "Bujumbura Mairie",
+   "now": [
+    {
+     "commune": "BJ-C09",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Mukike",
+   "province": "Bujumbura Rural",
+   "now": [
+    {
+     "commune": "BJ-C11",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Muramvya",
+   "province": "Muramvya",
+   "now": [
+    {
+     "commune": "GT-C06",
+     "share": 0.697
+    },
+    {
+     "commune": "BJ-C04",
+     "share": 0.278
+    }
+   ]
+  },
+  {
+   "name": "Muruta",
+   "province": "Kayanza",
+   "now": [
+    {
+     "commune": "BT-C02",
+     "share": 0.992
+    }
+   ]
+  },
+  {
+   "name": "Murwi",
+   "province": "Cibitoke",
+   "now": [
+    {
+     "commune": "BJ-C03",
+     "share": 0.61
+    },
+    {
+     "commune": "BJ-C02",
+     "share": 0.381
+    }
+   ]
+  },
+  {
+   "name": "Musigati",
+   "province": "Bubanza",
+   "now": [
+    {
+     "commune": "BJ-C01",
+     "share": 0.991
+    }
+   ]
+  },
+  {
+   "name": "Musongati",
+   "province": "Rutana",
+   "now": [
+    {
+     "commune": "BR-C04",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Mutaho",
+   "province": "Gitega",
+   "now": [
+    {
+     "commune": "GT-C01",
+     "share": 0.991
+    }
+   ]
+  },
+  {
+   "name": "Mutambu",
+   "province": "Bujumbura Rural",
+   "now": [
+    {
+     "commune": "BJ-C06",
+     "share": 0.93
+    },
+    {
+     "commune": "BJ-C11",
+     "share": 0.069
+    }
+   ]
+  },
+  {
+   "name": "Mutimbuzi",
+   "province": "Bujumbura Rural",
+   "now": [
+    {
+     "commune": "BJ-C10",
+     "share": 0.978
+    }
+   ]
+  },
+  {
+   "name": "Mutumba",
+   "province": "Karuzi",
+   "now": [
+    {
+     "commune": "GT-C04",
+     "share": 0.959
+    }
+   ]
+  },
+  {
+   "name": "Muyinga",
+   "province": "Muyinga",
+   "now": [
+    {
+     "commune": "BH-C06",
+     "share": 0.986
+    }
+   ]
+  },
+  {
+   "name": "Mwakiro",
+   "province": "Muyinga",
+   "now": [
+    {
+     "commune": "BH-C06",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Mwumba",
+   "province": "Ngozi",
+   "now": [
+    {
+     "commune": "BT-C07",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Ndava",
+   "province": "Mwaro",
+   "now": [
+    {
+     "commune": "GT-C08",
+     "share": 0.979
+    }
+   ]
+  },
+  {
+   "name": "Ngozi",
+   "province": "Ngozi",
+   "now": [
+    {
+     "commune": "BT-C07",
+     "share": 0.959
+    }
+   ]
+  },
+  {
+   "name": "Ntahangwa",
+   "province": "Bujumbura Mairie",
+   "now": [
+    {
+     "commune": "BJ-C10",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Ntega",
+   "province": "Kirundo",
+   "now": [
+    {
+     "commune": "BT-C04",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Nyabihanga",
+   "province": "Mwaro",
+   "now": [
+    {
+     "commune": "GT-C08",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Nyabikere",
+   "province": "Karuzi",
+   "now": [
+    {
+     "commune": "GT-C09",
+     "share": 0.985
+    }
+   ]
+  },
+  {
+   "name": "Nyabiraba",
+   "province": "Bujumbura Rural",
+   "now": [
+    {
+     "commune": "BJ-C11",
+     "share": 0.985
+    }
+   ]
+  },
+  {
+   "name": "Nyabitsinda",
+   "province": "Ruyigi",
+   "now": [
+    {
+     "commune": "BH-C05",
+     "share": 0.95
+    }
+   ]
+  },
+  {
+   "name": "Nyamurenza",
+   "province": "Ngozi",
+   "now": [
+    {
+     "commune": "BT-C03",
+     "share": 0.98
+    }
+   ]
+  },
+  {
+   "name": "Nyanrusange",
+   "province": "Gitega",
+   "now": [
+    {
+     "commune": "GT-C02",
+     "share": 0.99
+    }
+   ]
+  },
+  {
+   "name": "Nyanza-Lac",
+   "province": "Makamba",
+   "now": [
+    {
+     "commune": "BR-C05",
+     "share": 0.997
+    }
+   ]
+  },
+  {
+   "name": "Rango",
+   "province": "Kayanza",
+   "now": [
+    {
+     "commune": "BT-C06",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Rugazi",
+   "province": "Bubanza",
+   "now": [
+    {
+     "commune": "BJ-C05",
+     "share": 0.998
+    }
+   ]
+  },
+  {
+   "name": "Rugombo",
+   "province": "Cibitoke",
+   "now": [
+    {
+     "commune": "BJ-C03",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Ruhororo",
+   "province": "Ngozi",
+   "now": [
+    {
+     "commune": "BT-C08",
+     "share": 0.974
+    }
+   ]
+  },
+  {
+   "name": "Rumonge",
+   "province": "Rumonge",
+   "now": [
+    {
+     "commune": "BR-C06",
+     "share": 0.987
+    }
+   ]
+  },
+  {
+   "name": "Rusaka",
+   "province": "Mwaro",
+   "now": [
+    {
+     "commune": "GT-C08",
+     "share": 0.668
+    },
+    {
+     "commune": "GT-C07",
+     "share": 0.293
+    }
+   ]
+  },
+  {
+   "name": "Rutana",
+   "province": "Rutana",
+   "now": [
+    {
+     "commune": "BR-C07",
+     "share": 0.994
+    }
+   ]
+  },
+  {
+   "name": "Rutegama",
+   "province": "Muramvya",
+   "now": [
+    {
+     "commune": "GT-C05",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Rutovu",
+   "province": "Bururi",
+   "now": [
+    {
+     "commune": "BR-C01",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Ruyigi",
+   "province": "Ruyigi",
+   "now": [
+    {
+     "commune": "BH-C07",
+     "share": 0.822
+    },
+    {
+     "commune": "BH-C01",
+     "share": 0.172
+    }
+   ]
+  },
+  {
+   "name": "Ryansoro",
+   "province": "Gitega",
+   "now": [
+    {
+     "commune": "GT-C02",
+     "share": 0.657
+    },
+    {
+     "commune": "BR-C03",
+     "share": 0.334
+    }
+   ]
+  },
+  {
+   "name": "Shombo",
+   "province": "Karuzi",
+   "now": [
+    {
+     "commune": "GT-C09",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Songa",
+   "province": "Bururi",
+   "now": [
+    {
+     "commune": "BR-C03",
+     "share": 0.997
+    }
+   ]
+  },
+  {
+   "name": "Tangara",
+   "province": "Ngozi",
+   "now": [
+    {
+     "commune": "BT-C08",
+     "share": 0.986
+    }
+   ]
+  },
+  {
+   "name": "Vugizo",
+   "province": "Makamba",
+   "now": [
+    {
+     "commune": "BR-C05",
+     "share": 0.995
+    }
+   ]
+  },
+  {
+   "name": "Vumbi",
+   "province": "Kirundo",
+   "now": [
+    {
+     "commune": "BT-C04",
+     "share": 0.996
+    }
+   ]
+  },
+  {
+   "name": "Vyanda",
+   "province": "Bururi",
+   "now": [
+    {
+     "commune": "BR-C01",
+     "share": 0.984
+    }
+   ]
+  }
+ ]
+}

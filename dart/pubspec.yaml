@@ -1,0 +1,16 @@
+name: burundi_geo
+description: >-
+  Burundi provinces, communes, zones and collines with coordinates, 2024
+  population and a point lookup (which colline is this GPS position in?).
+version: 1.0.0
+repository: https://github.com/Blixy4/burundi-map
+issue_tracker: https://github.com/Blixy4/burundi-map/issues
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.2.0
+
+dev_dependencies:
+  test: ^1.25.0

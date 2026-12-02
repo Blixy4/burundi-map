@@ -1,0 +1,1604 @@
+{
+ "source": "Burundi administrative boundaries (2016), via HDX",
+ "licence": "CC BY 3.0 IGO",
+ "method": "share is the part of the former area inside the present commune, computed from the boundaries; overlaps under 5% are left out",
+ "note": "share is the part of the former commune that lies inside the present commune (0 to 1). In former_provinces, communes counts how many former communes touch the present province.",
+ "former_provinces": [
+  {
+   "name": "Bubanza",
+   "now": [
+    {
+     "id": "BJ",
+     "name": "Bujumbura",
+     "communes": 5
+    }
+   ]
+  },
+  {
+   "name": "Bujumbura Mairie",
+   "now": [
+    {
+     "id": "BJ",
+     "name": "Bujumbura",
+     "communes": 3
+    }
+   ]
+  },
+  {
+   "name": "Bujumbura Rural",
+   "now": [
+    {
+     "id": "BJ",
+     "name": "Bujumbura",
+     "communes": 14
+    }
+   ]
+  },
+  {
+   "name": "Bururi",
+   "now": [
+    {
+     "id": "BR",
+     "name": "Burunga",
+     "communes": 6
+    }
+   ]
+  },
+  {
+   "name": "Cankuzo",
+   "now": [
+    {
+     "id": "BH",
+     "name": "Buhumuza",
+     "communes": 7
+    }
+   ]
+  },
+  {
+   "name": "Cibitoke",
+   "now": [
+    {
+     "id": "BJ",
+     "name": "Bujumbura",
+     "communes": 8
+    }
+   ]
+  },
+  {
+   "name": "Gitega",
+   "now": [
+    {
+     "id": "GT",
+     "name": "Gitega",
+     "communes": 11
+    },
+    {
+     "id": "BR",
+     "name": "Burunga",
+     "communes": 1
+    }
+   ]
+  },
+  {
+   "name": "Karuzi",
+   "now": [
+    {
+     "id": "GT",
+     "name": "Gitega",
+     "communes": 8
+    }
+   ]
+  },
+  {
+   "name": "Kayanza",
+   "now": [
+    {
+     "id": "BT",
+     "name": "Butanyerera",
+     "communes": 9
+    }
+   ]
+  },
+  {
+   "name": "Kirundo",
+   "now": [
+    {
+     "id": "BT",
+     "name": "Butanyerera",
+     "communes": 7
+    }
+   ]
+  },
+  {
+   "name": "Makamba",
+   "now": [
+    {
+     "id": "BR",
+     "name": "Burunga",
+     "communes": 6
+    }
+   ]
+  },
+  {
+   "name": "Muramvya",
+   "now": [
+    {
+     "id": "GT",
+     "name": "Gitega",
+     "communes": 6
+    },
+    {
+     "id": "BT",
+     "name": "Butanyerera",
+     "communes": 1
+    },
+    {
+     "id": "BJ",
+     "name": "Bujumbura",
+     "communes": 1
+    }
+   ]
+  },
+  {
+   "name": "Muyinga",
+   "now": [
+    {
+     "id": "BH",
+     "name": "Buhumuza",
+     "communes": 7
+    }
+   ]
+  },
+  {
+   "name": "Mwaro",
+   "now": [
+    {
+     "id": "GT",
+     "name": "Gitega",
+     "communes": 7
+    }
+   ]
+  },
+  {
+   "name": "Ngozi",
+   "now": [
+    {
+     "id": "BT",
+     "name": "Butanyerera",
+     "communes": 10
+    }
+   ]
+  },
+  {
+   "name": "Rumonge",
+   "now": [
+    {
+     "id": "BR",
+     "name": "Burunga",
+     "communes": 3
+    },
+    {
+     "id": "BJ",
+     "name": "Bujumbura",
+     "communes": 2
+    }
+   ]
+  },
+  {
+   "name": "Rutana",
+   "now": [
+    {
+     "id": "BR",
+     "name": "Burunga",
+     "communes": 6
+    }
+   ]
+  },
+  {
+   "name": "Ruyigi",
+   "now": [
+    {
+     "id": "BH",
+     "name": "Buhumuza",
+     "communes": 8
+    }
+   ]
+  }
+ ],
+ "former_communes": [
+  {
+   "name": "Bisoro",
+   "former_province": "Mwaro",
+   "now": [
+    {
+     "id": "GT-C07",
+     "name": "Mwaro",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Bubanza",
+   "former_province": "Bubanza",
+   "now": [
+    {
+     "id": "BJ-C01",
+     "name": "Bubanza",
+     "share": 0.973
+    }
+   ]
+  },
+  {
+   "name": "Bugabira",
+   "former_province": "Kirundo",
+   "now": [
+    {
+     "id": "BT-C04",
+     "name": "Kirundo",
+     "share": 0.994
+    }
+   ]
+  },
+  {
+   "name": "Buganda",
+   "former_province": "Cibitoke",
+   "now": [
+    {
+     "id": "BJ-C02",
+     "name": "Bukinanyana",
+     "share": 0.907
+    },
+    {
+     "id": "BJ-C03",
+     "name": "Cibitoke",
+     "share": 0.079
+    }
+   ]
+  },
+  {
+   "name": "Bugarama",
+   "former_province": "Rumonge",
+   "now": [
+    {
+     "id": "BJ-C08",
+     "name": "Muhuta",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Bugendana",
+   "former_province": "Gitega",
+   "now": [
+    {
+     "id": "GT-C01",
+     "name": "Bugendana",
+     "share": 0.994
+    }
+   ]
+  },
+  {
+   "name": "Bugenyuzi",
+   "former_province": "Karuzi",
+   "now": [
+    {
+     "id": "GT-C04",
+     "name": "Karusi",
+     "share": 0.739
+    },
+    {
+     "id": "GT-C09",
+     "name": "Shombo",
+     "share": 0.261
+    }
+   ]
+  },
+  {
+   "name": "Buhiga",
+   "former_province": "Karuzi",
+   "now": [
+    {
+     "id": "GT-C04",
+     "name": "Karusi",
+     "share": 0.983
+    }
+   ]
+  },
+  {
+   "name": "Buhinyuza",
+   "former_province": "Muyinga",
+   "now": [
+    {
+     "id": "BH-C06",
+     "name": "Muyinga",
+     "share": 0.998
+    }
+   ]
+  },
+  {
+   "name": "Bukemba",
+   "former_province": "Rutana",
+   "now": [
+    {
+     "id": "BR-C07",
+     "name": "Rutana",
+     "share": 0.996
+    }
+   ]
+  },
+  {
+   "name": "Bukeye",
+   "former_province": "Muramvya",
+   "now": [
+    {
+     "id": "BT-C05",
+     "name": "Matongo",
+     "share": 0.616
+    },
+    {
+     "id": "GT-C06",
+     "name": "Muramvya",
+     "share": 0.382
+    }
+   ]
+  },
+  {
+   "name": "Bukinanyana",
+   "former_province": "Cibitoke",
+   "now": [
+    {
+     "id": "BJ-C02",
+     "name": "Bukinanyana",
+     "share": 0.998
+    }
+   ]
+  },
+  {
+   "name": "Bukirasazi",
+   "former_province": "Gitega",
+   "now": [
+    {
+     "id": "GT-C02",
+     "name": "Gishubi",
+     "share": 0.989
+    }
+   ]
+  },
+  {
+   "name": "Burambi",
+   "former_province": "Rumonge",
+   "now": [
+    {
+     "id": "BR-C06",
+     "name": "Rumonge",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Buraza",
+   "former_province": "Gitega",
+   "now": [
+    {
+     "id": "GT-C02",
+     "name": "Gishubi",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Bururi",
+   "former_province": "Bururi",
+   "now": [
+    {
+     "id": "BR-C01",
+     "name": "Bururi",
+     "share": 0.994
+    }
+   ]
+  },
+  {
+   "name": "Busiga",
+   "former_province": "Ngozi",
+   "now": [
+    {
+     "id": "BT-C07",
+     "name": "Ngozi",
+     "share": 0.57
+    },
+    {
+     "id": "BT-C02",
+     "name": "Kayanza",
+     "share": 0.421
+    }
+   ]
+  },
+  {
+   "name": "Busoni",
+   "former_province": "Kirundo",
+   "now": [
+    {
+     "id": "BT-C01",
+     "name": "Busoni",
+     "share": 0.997
+    }
+   ]
+  },
+  {
+   "name": "Butaganzwa",
+   "former_province": "Kayanza",
+   "now": [
+    {
+     "id": "BT-C05",
+     "name": "Matongo",
+     "share": 0.995
+    }
+   ]
+  },
+  {
+   "name": "Butaganzwa",
+   "former_province": "Ruyigi",
+   "now": [
+    {
+     "id": "BH-C01",
+     "name": "Butaganzwa",
+     "share": 0.969
+    }
+   ]
+  },
+  {
+   "name": "Butezi",
+   "former_province": "Ruyigi",
+   "now": [
+    {
+     "id": "BH-C07",
+     "name": "Ruyigi",
+     "share": 0.996
+    }
+   ]
+  },
+  {
+   "name": "Butihinda",
+   "former_province": "Muyinga",
+   "now": [
+    {
+     "id": "BH-C02",
+     "name": "Butihinda",
+     "share": 0.989
+    }
+   ]
+  },
+  {
+   "name": "Buyengero",
+   "former_province": "Rumonge",
+   "now": [
+    {
+     "id": "BR-C06",
+     "name": "Rumonge",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Bwambarangwe",
+   "former_province": "Kirundo",
+   "now": [
+    {
+     "id": "BT-C01",
+     "name": "Busoni",
+     "share": 0.997
+    }
+   ]
+  },
+  {
+   "name": "Bweru",
+   "former_province": "Ruyigi",
+   "now": [
+    {
+     "id": "BH-C07",
+     "name": "Ruyigi",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Cankuzo",
+   "former_province": "Cankuzo",
+   "now": [
+    {
+     "id": "BH-C03",
+     "name": "Cankuzo",
+     "share": 0.902
+    },
+    {
+     "id": "BH-C07",
+     "name": "Ruyigi",
+     "share": 0.07
+    }
+   ]
+  },
+  {
+   "name": "Cendajuru",
+   "former_province": "Cankuzo",
+   "now": [
+    {
+     "id": "BH-C04",
+     "name": "Gisagara",
+     "share": 0.937
+    },
+    {
+     "id": "BH-C03",
+     "name": "Cankuzo",
+     "share": 0.052
+    }
+   ]
+  },
+  {
+   "name": "Gahombo",
+   "former_province": "Kayanza",
+   "now": [
+    {
+     "id": "BT-C06",
+     "name": "Muhanga",
+     "share": 0.99
+    }
+   ]
+  },
+  {
+   "name": "Gashikanwa",
+   "former_province": "Ngozi",
+   "now": [
+    {
+     "id": "BT-C08",
+     "name": "Tangara",
+     "share": 0.957
+    }
+   ]
+  },
+  {
+   "name": "Gashoho",
+   "former_province": "Muyinga",
+   "now": [
+    {
+     "id": "BH-C02",
+     "name": "Butihinda",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Gasorwe",
+   "former_province": "Muyinga",
+   "now": [
+    {
+     "id": "BH-C06",
+     "name": "Muyinga",
+     "share": 0.992
+    }
+   ]
+  },
+  {
+   "name": "Gatara",
+   "former_province": "Kayanza",
+   "now": [
+    {
+     "id": "BT-C05",
+     "name": "Matongo",
+     "share": 0.991
+    }
+   ]
+  },
+  {
+   "name": "Gihanga",
+   "former_province": "Bubanza",
+   "now": [
+    {
+     "id": "BJ-C05",
+     "name": "Mpanda",
+     "share": 0.98
+    }
+   ]
+  },
+  {
+   "name": "Giharo",
+   "former_province": "Rutana",
+   "now": [
+    {
+     "id": "BR-C04",
+     "name": "Musongati",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Giheta",
+   "former_province": "Gitega",
+   "now": [
+    {
+     "id": "GT-C03",
+     "name": "Gitega",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Gihogazi",
+   "former_province": "Karuzi",
+   "now": [
+    {
+     "id": "GT-C09",
+     "name": "Shombo",
+     "share": 0.986
+    }
+   ]
+  },
+  {
+   "name": "Gisagara",
+   "former_province": "Cankuzo",
+   "now": [
+    {
+     "id": "BH-C04",
+     "name": "Gisagara",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Gishubi",
+   "former_province": "Gitega",
+   "now": [
+    {
+     "id": "GT-C02",
+     "name": "Gishubi",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Gisozi",
+   "former_province": "Mwaro",
+   "now": [
+    {
+     "id": "GT-C07",
+     "name": "Mwaro",
+     "share": 0.987
+    }
+   ]
+  },
+  {
+   "name": "Gisuru",
+   "former_province": "Ruyigi",
+   "now": [
+    {
+     "id": "BH-C05",
+     "name": "Gisuru",
+     "share": 0.972
+    }
+   ]
+  },
+  {
+   "name": "Gitanga",
+   "former_province": "Rutana",
+   "now": [
+    {
+     "id": "BR-C07",
+     "name": "Rutana",
+     "share": 0.998
+    }
+   ]
+  },
+  {
+   "name": "Gitaramuka",
+   "former_province": "Karuzi",
+   "now": [
+    {
+     "id": "GT-C04",
+     "name": "Karusi",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "name": "Gitega",
+   "former_province": "Gitega",
+   "now": [
+    {
+     "id": "GT-C03",
+     "name": "Gitega",
+     "share": 0.99
+    }
+   ]
+  },
+  {
+   "name": "Giteranyi",
+   "former_province": "Muyinga",
+   "now": [
+    {
+     "id": "BH-C02",
+     "name": "Butihinda",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Gitobe",
+   "former_province": "Kirundo",
+   "now": [
+    {
+     "id": "BT-C01",
+     "name": "Busoni",
+     "share": 0.995
+    }
+   ]
+  },
+  {
+   "name": "Isale",
+   "former_province": "Bujumbura Rural",
+   "now": [
+    {
+     "id": "BJ-C10",
+     "name": "Ntahangwa",
+     "share": 0.512
+    },
+    {
+     "id": "BJ-C04",
+     "name": "Isare",
+     "share": 0.473
+    }
+   ]
+  },
+  {
+   "name": "Itaba",
+   "former_province": "Gitega",
+   "now": [
+    {
+     "id": "GT-C03",
+     "name": "Gitega",
+     "share": 0.98
+    }
+   ]
+  },
+  {
+   "name": "Kabarore",
+   "former_province": "Kayanza",
+   "now": [
+    {
+     "id": "BT-C02",
+     "name": "Kayanza",
+     "share": 0.979
+    }
+   ]
+  },
+  {
+   "name": "Kabezi",
+   "former_province": "Bujumbura Rural",
+   "now": [
+    {
+     "id": "BJ-C06",
+     "name": "Mugere",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "name": "Kanyosha",
+   "former_province": "Bujumbura Rural",
+   "now": [
+    {
+     "id": "BJ-C06",
+     "name": "Mugere",
+     "share": 0.638
+    },
+    {
+     "id": "BJ-C09",
+     "name": "Mukaza",
+     "share": 0.221
+    },
+    {
+     "id": "BJ-C11",
+     "name": "Rwibaga",
+     "share": 0.133
+    }
+   ]
+  },
+  {
+   "name": "Kayanza",
+   "former_province": "Kayanza",
+   "now": [
+    {
+     "id": "BT-C02",
+     "name": "Kayanza",
+     "share": 0.989
+    }
+   ]
+  },
+  {
+   "name": "Kayogoro",
+   "former_province": "Makamba",
+   "now": [
+    {
+     "id": "BR-C02",
+     "name": "Makamba",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Kayokwe",
+   "former_province": "Mwaro",
+   "now": [
+    {
+     "id": "GT-C07",
+     "name": "Mwaro",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Kibago",
+   "former_province": "Makamba",
+   "now": [
+    {
+     "id": "BR-C02",
+     "name": "Makamba",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Kigamba",
+   "former_province": "Cankuzo",
+   "now": [
+    {
+     "id": "BH-C03",
+     "name": "Cankuzo",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Kiganda",
+   "former_province": "Muramvya",
+   "now": [
+    {
+     "id": "GT-C05",
+     "name": "Kiganda",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Kinyinya",
+   "former_province": "Ruyigi",
+   "now": [
+    {
+     "id": "BH-C05",
+     "name": "Gisuru",
+     "share": 0.976
+    }
+   ]
+  },
+  {
+   "name": "Kiremba",
+   "former_province": "Ngozi",
+   "now": [
+    {
+     "id": "BT-C03",
+     "name": "Kiremba",
+     "share": 0.971
+    }
+   ]
+  },
+  {
+   "name": "Kirundo",
+   "former_province": "Kirundo",
+   "now": [
+    {
+     "id": "BT-C04",
+     "name": "Kirundo",
+     "share": 0.996
+    }
+   ]
+  },
+  {
+   "name": "Mabanda",
+   "former_province": "Makamba",
+   "now": [
+    {
+     "id": "BR-C05",
+     "name": "Nyanza",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Mabayi",
+   "former_province": "Cibitoke",
+   "now": [
+    {
+     "id": "BJ-C07",
+     "name": "Mugina",
+     "share": 0.992
+    }
+   ]
+  },
+  {
+   "name": "Makamba",
+   "former_province": "Makamba",
+   "now": [
+    {
+     "id": "BR-C02",
+     "name": "Makamba",
+     "share": 0.976
+    }
+   ]
+  },
+  {
+   "name": "Makebuko",
+   "former_province": "Gitega",
+   "now": [
+    {
+     "id": "GT-C03",
+     "name": "Gitega",
+     "share": 0.996
+    }
+   ]
+  },
+  {
+   "name": "Marangara",
+   "former_province": "Ngozi",
+   "now": [
+    {
+     "id": "BT-C03",
+     "name": "Kiremba",
+     "share": 0.985
+    }
+   ]
+  },
+  {
+   "name": "Matana",
+   "former_province": "Bururi",
+   "now": [
+    {
+     "id": "BR-C03",
+     "name": "Matana",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "name": "Matongo",
+   "former_province": "Kayanza",
+   "now": [
+    {
+     "id": "BT-C05",
+     "name": "Matongo",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Mbuye",
+   "former_province": "Muramvya",
+   "now": [
+    {
+     "id": "GT-C05",
+     "name": "Kiganda",
+     "share": 0.566
+    },
+    {
+     "id": "GT-C06",
+     "name": "Muramvya",
+     "share": 0.426
+    }
+   ]
+  },
+  {
+   "name": "Mishiha",
+   "former_province": "Cankuzo",
+   "now": [
+    {
+     "id": "BH-C04",
+     "name": "Gisagara",
+     "share": 0.969
+    }
+   ]
+  },
+  {
+   "name": "Mpanda",
+   "former_province": "Bubanza",
+   "now": [
+    {
+     "id": "BJ-C05",
+     "name": "Mpanda",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Mpinga-Kayove",
+   "former_province": "Rutana",
+   "now": [
+    {
+     "id": "BR-C04",
+     "name": "Musongati",
+     "share": 0.998
+    }
+   ]
+  },
+  {
+   "name": "Mubimbi",
+   "former_province": "Bujumbura Rural",
+   "now": [
+    {
+     "id": "BJ-C04",
+     "name": "Isare",
+     "share": 0.979
+    }
+   ]
+  },
+  {
+   "name": "Mugamba",
+   "former_province": "Bururi",
+   "now": [
+    {
+     "id": "BR-C03",
+     "name": "Matana",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Mugina",
+   "former_province": "Cibitoke",
+   "now": [
+    {
+     "id": "BJ-C07",
+     "name": "Mugina",
+     "share": 0.985
+    }
+   ]
+  },
+  {
+   "name": "Mugongomanga",
+   "former_province": "Bujumbura Rural",
+   "now": [
+    {
+     "id": "BJ-C11",
+     "name": "Rwibaga",
+     "share": 0.826
+    },
+    {
+     "id": "BJ-C04",
+     "name": "Isare",
+     "share": 0.173
+    }
+   ]
+  },
+  {
+   "name": "Muha",
+   "former_province": "Bujumbura Mairie",
+   "now": [
+    {
+     "id": "BJ-C06",
+     "name": "Mugere",
+     "share": 0.995
+    }
+   ]
+  },
+  {
+   "name": "Muhanga",
+   "former_province": "Kayanza",
+   "now": [
+    {
+     "id": "BT-C06",
+     "name": "Muhanga",
+     "share": 0.991
+    }
+   ]
+  },
+  {
+   "name": "Muhuta",
+   "former_province": "Rumonge",
+   "now": [
+    {
+     "id": "BJ-C08",
+     "name": "Muhuta",
+     "share": 0.978
+    }
+   ]
+  },
+  {
+   "name": "Mukaza",
+   "former_province": "Bujumbura Mairie",
+   "now": [
+    {
+     "id": "BJ-C09",
+     "name": "Mukaza",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Mukike",
+   "former_province": "Bujumbura Rural",
+   "now": [
+    {
+     "id": "BJ-C11",
+     "name": "Rwibaga",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Muramvya",
+   "former_province": "Muramvya",
+   "now": [
+    {
+     "id": "GT-C06",
+     "name": "Muramvya",
+     "share": 0.697
+    },
+    {
+     "id": "BJ-C04",
+     "name": "Isare",
+     "share": 0.278
+    }
+   ]
+  },
+  {
+   "name": "Muruta",
+   "former_province": "Kayanza",
+   "now": [
+    {
+     "id": "BT-C02",
+     "name": "Kayanza",
+     "share": 0.992
+    }
+   ]
+  },
+  {
+   "name": "Murwi",
+   "former_province": "Cibitoke",
+   "now": [
+    {
+     "id": "BJ-C03",
+     "name": "Cibitoke",
+     "share": 0.61
+    },
+    {
+     "id": "BJ-C02",
+     "name": "Bukinanyana",
+     "share": 0.381
+    }
+   ]
+  },
+  {
+   "name": "Musigati",
+   "former_province": "Bubanza",
+   "now": [
+    {
+     "id": "BJ-C01",
+     "name": "Bubanza",
+     "share": 0.991
+    }
+   ]
+  },
+  {
+   "name": "Musongati",
+   "former_province": "Rutana",
+   "now": [
+    {
+     "id": "BR-C04",
+     "name": "Musongati",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Mutaho",
+   "former_province": "Gitega",
+   "now": [
+    {
+     "id": "GT-C01",
+     "name": "Bugendana",
+     "share": 0.991
+    }
+   ]
+  },
+  {
+   "name": "Mutambu",
+   "former_province": "Bujumbura Rural",
+   "now": [
+    {
+     "id": "BJ-C06",
+     "name": "Mugere",
+     "share": 0.93
+    },
+    {
+     "id": "BJ-C11",
+     "name": "Rwibaga",
+     "share": 0.069
+    }
+   ]
+  },
+  {
+   "name": "Mutimbuzi",
+   "former_province": "Bujumbura Rural",
+   "now": [
+    {
+     "id": "BJ-C10",
+     "name": "Ntahangwa",
+     "share": 0.978
+    }
+   ]
+  },
+  {
+   "name": "Mutumba",
+   "former_province": "Karuzi",
+   "now": [
+    {
+     "id": "GT-C04",
+     "name": "Karusi",
+     "share": 0.959
+    }
+   ]
+  },
+  {
+   "name": "Muyinga",
+   "former_province": "Muyinga",
+   "now": [
+    {
+     "id": "BH-C06",
+     "name": "Muyinga",
+     "share": 0.986
+    }
+   ]
+  },
+  {
+   "name": "Mwakiro",
+   "former_province": "Muyinga",
+   "now": [
+    {
+     "id": "BH-C06",
+     "name": "Muyinga",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Mwumba",
+   "former_province": "Ngozi",
+   "now": [
+    {
+     "id": "BT-C07",
+     "name": "Ngozi",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Ndava",
+   "former_province": "Mwaro",
+   "now": [
+    {
+     "id": "GT-C08",
+     "name": "Nyabihanga",
+     "share": 0.979
+    }
+   ]
+  },
+  {
+   "name": "Ngozi",
+   "former_province": "Ngozi",
+   "now": [
+    {
+     "id": "BT-C07",
+     "name": "Ngozi",
+     "share": 0.959
+    }
+   ]
+  },
+  {
+   "name": "Ntahangwa",
+   "former_province": "Bujumbura Mairie",
+   "now": [
+    {
+     "id": "BJ-C10",
+     "name": "Ntahangwa",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Ntega",
+   "former_province": "Kirundo",
+   "now": [
+    {
+     "id": "BT-C04",
+     "name": "Kirundo",
+     "share": 0.993
+    }
+   ]
+  },
+  {
+   "name": "Nyabihanga",
+   "former_province": "Mwaro",
+   "now": [
+    {
+     "id": "GT-C08",
+     "name": "Nyabihanga",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Nyabikere",
+   "former_province": "Karuzi",
+   "now": [
+    {
+     "id": "GT-C09",
+     "name": "Shombo",
+     "share": 0.985
+    }
+   ]
+  },
+  {
+   "name": "Nyabiraba",
+   "former_province": "Bujumbura Rural",
+   "now": [
+    {
+     "id": "BJ-C11",
+     "name": "Rwibaga",
+     "share": 0.985
+    }
+   ]
+  },
+  {
+   "name": "Nyabitsinda",
+   "former_province": "Ruyigi",
+   "now": [
+    {
+     "id": "BH-C05",
+     "name": "Gisuru",
+     "share": 0.95
+    }
+   ]
+  },
+  {
+   "name": "Nyamurenza",
+   "former_province": "Ngozi",
+   "now": [
+    {
+     "id": "BT-C03",
+     "name": "Kiremba",
+     "share": 0.98
+    }
+   ]
+  },
+  {
+   "name": "Nyanrusange",
+   "former_province": "Gitega",
+   "now": [
+    {
+     "id": "GT-C02",
+     "name": "Gishubi",
+     "share": 0.99
+    }
+   ]
+  },
+  {
+   "name": "Nyanza-Lac",
+   "former_province": "Makamba",
+   "now": [
+    {
+     "id": "BR-C05",
+     "name": "Nyanza",
+     "share": 0.997
+    }
+   ]
+  },
+  {
+   "name": "Rango",
+   "former_province": "Kayanza",
+   "now": [
+    {
+     "id": "BT-C06",
+     "name": "Muhanga",
+     "share": 0.988
+    }
+   ]
+  },
+  {
+   "name": "Rugazi",
+   "former_province": "Bubanza",
+   "now": [
+    {
+     "id": "BJ-C05",
+     "name": "Mpanda",
+     "share": 0.998
+    }
+   ]
+  },
+  {
+   "name": "Rugombo",
+   "former_province": "Cibitoke",
+   "now": [
+    {
+     "id": "BJ-C03",
+     "name": "Cibitoke",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Ruhororo",
+   "former_province": "Ngozi",
+   "now": [
+    {
+     "id": "BT-C08",
+     "name": "Tangara",
+     "share": 0.974
+    }
+   ]
+  },
+  {
+   "name": "Rumonge",
+   "former_province": "Rumonge",
+   "now": [
+    {
+     "id": "BR-C06",
+     "name": "Rumonge",
+     "share": 0.987
+    }
+   ]
+  },
+  {
+   "name": "Rusaka",
+   "former_province": "Mwaro",
+   "now": [
+    {
+     "id": "GT-C08",
+     "name": "Nyabihanga",
+     "share": 0.668
+    },
+    {
+     "id": "GT-C07",
+     "name": "Mwaro",
+     "share": 0.293
+    }
+   ]
+  },
+  {
+   "name": "Rutana",
+   "former_province": "Rutana",
+   "now": [
+    {
+     "id": "BR-C07",
+     "name": "Rutana",
+     "share": 0.994
+    }
+   ]
+  },
+  {
+   "name": "Rutegama",
+   "former_province": "Muramvya",
+   "now": [
+    {
+     "id": "GT-C05",
+     "name": "Kiganda",
+     "share": 0.999
+    }
+   ]
+  },
+  {
+   "name": "Rutovu",
+   "former_province": "Bururi",
+   "now": [
+    {
+     "id": "BR-C01",
+     "name": "Bururi",
+     "share": 0.982
+    }
+   ]
+  },
+  {
+   "name": "Ruyigi",
+   "former_province": "Ruyigi",
+   "now": [
+    {
+     "id": "BH-C07",
+     "name": "Ruyigi",
+     "share": 0.822
+    },
+    {
+     "id": "BH-C01",
+     "name": "Butaganzwa",
+     "share": 0.172
+    }
+   ]
+  },
+  {
+   "name": "Ryansoro",
+   "former_province": "Gitega",
+   "now": [
+    {
+     "id": "GT-C02",
+     "name": "Gishubi",
+     "share": 0.657
+    },
+    {
+     "id": "BR-C03",
+     "name": "Matana",
+     "share": 0.334
+    }
+   ]
+  },
+  {
+   "name": "Shombo",
+   "former_province": "Karuzi",
+   "now": [
+    {
+     "id": "GT-C09",
+     "name": "Shombo",
+     "share": 0.984
+    }
+   ]
+  },
+  {
+   "name": "Songa",
+   "former_province": "Bururi",
+   "now": [
+    {
+     "id": "BR-C03",
+     "name": "Matana",
+     "share": 0.997
+    }
+   ]
+  },
+  {
+   "name": "Tangara",
+   "former_province": "Ngozi",
+   "now": [
+    {
+     "id": "BT-C08",
+     "name": "Tangara",
+     "share": 0.986
+    }
+   ]
+  },
+  {
+   "name": "Vugizo",
+   "former_province": "Makamba",
+   "now": [
+    {
+     "id": "BR-C05",
+     "name": "Nyanza",
+     "share": 0.995
+    }
+   ]
+  },
+  {
+   "name": "Vumbi",
+   "former_province": "Kirundo",
+   "now": [
+    {
+     "id": "BT-C04",
+     "name": "Kirundo",
+     "share": 0.996
+    }
+   ]
+  },
+  {
+   "name": "Vyanda",
+   "former_province": "Bururi",
+   "now": [
+    {
+     "id": "BR-C01",
+     "name": "Bururi",
+     "share": 0.984
+    }
+   ]
+  }
+ ]
+}

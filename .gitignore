@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+
+# Dart (a package does not commit its lock file)
+dart/.dart_tool/
+dart/pubspec.lock
+dart/.packages
+
+# Editors and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this data or software, please cite it as below."
+title: "Burundi Map: provinces, communes, zones and collines with coordinates"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-02
+authors:
+  - alias: Blixy4
+repository-code: "https://github.com/Blixy4/burundi-map"
+url: "https://blixy4.github.io/burundi-map/"
+license: CC-BY-3.0-IGO
+keywords:
+  - Burundi
+  - administrative boundaries
+  - provinces
+  - communes
+  - collines
+  - geojson
+abstract: >-
+  Burundi's administrative structure (5 provinces, 42 communes, 451 zones,
+  3,044 collines) with coordinates and the 2024 census population per province,
+  plus an interactive map in English, French and Kirundi. Boundaries come from
+  the COD-AB dataset published on HDX by IGEBU and OCHA.
