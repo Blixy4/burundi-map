@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.1 (2026-12-02)
+
+### Map
+- A detail card for the selected province, commune, zone or colline: ID, where it is, centre coordinates, residents and share of Burundi, what it contains.
+- Buttons on the card: copy ID, coordinates, link or terminal command; open in OpenStreetMap or Google Maps; download the area as GeoJSON.
+- Links such as `#BR-C05-Z10-H01` open straight on that place.
+
+### Documentation
+- README with pictures (maps in light and dark, terminal examples), an "At a glance" table and full links, so the PyPI and pub.dev pages show them.
+- `tools/build_images.py` rebuilds the pictures (`docs/images/`, SVG and PNG).
+- Install help for Linux systems that block `pip install` (`externally-managed-environment`): use pipx or a virtual environment.
+- Examples that use a commune name shared with a zone now use its ID (`--in BR-C05`).
+
 ## 1.0.0 (2026-12-02)
 
 First release.

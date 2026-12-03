@@ -4,6 +4,16 @@ Burundi's provinces, communes, zones and collines for Dart and Flutter, with the
 
 Data and licence: see the [burundi-map](https://github.com/Blixy4/burundi-map) repository. Created and maintained by [Blixy4](https://github.com/Blixy4).
 
+![Burundi's 5 provinces with their 2024 census population](https://raw.githubusercontent.com/Blixy4/burundi-map/main/docs/images/map-provinces.png)
+
+## Install
+
+```
+dart pub add burundi_geo
+```
+
+In a Flutter app, use `flutter pub add burundi_geo`.
+
 ## Use
 
 ```dart

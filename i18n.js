@@ -1,6 +1,8 @@
 // Interface translations. Edit the text between quotes only; keep the {…} placeholders.
 window.I18N = {
   en: {
+    kProvince: "Province", kCommune: "Commune", kZone: "Zone", kHill: "Colline or quartier", id: "ID", locatedIn: "Located in", centre: "Centre (lat, lon)", population: "Residents", share: "{n}% of Burundi", contains: "Contains",
+    copyId: "Copy ID", copyCoords: "Copy coordinates", copyLink: "Copy link", copyCmd: "Copy terminal command", openOsm: "Open in OpenStreetMap", openGoogle: "Open in Google Maps", download: "Download GeoJSON", copied: "Copied",
     title: "Burundi subdivisions", mapLabel: "Map of Burundi", language: "Language", country: "Whole country",
     hint: "Darker provinces have more residents. Select a province, then a commune.",
     search: "Search by name or ID", example: "Example: Gitanga, BR-C07 or RN1",
@@ -19,6 +21,8 @@ window.I18N = {
     layerError: "Some map layers could not be loaded."
   },
   fr: {
+    kProvince: "Province", kCommune: "Commune", kZone: "Zone", kHill: "Colline ou quartier", id: "Identifiant", locatedIn: "Situé dans", centre: "Centre (lat, lon)", population: "Habitants", share: "{n} % du Burundi", contains: "Contient",
+    copyId: "Copier l'identifiant", copyCoords: "Copier les coordonnées", copyLink: "Copier le lien", copyCmd: "Copier la commande", openOsm: "Ouvrir dans OpenStreetMap", openGoogle: "Ouvrir dans Google Maps", download: "Télécharger le GeoJSON", copied: "Copié",
     title: "Subdivisions du Burundi", mapLabel: "Carte du Burundi", language: "Langue", country: "Tout le pays",
     hint: "Les provinces les plus foncées sont les plus peuplées. Choisissez une province, puis une commune.",
     search: "Rechercher par nom ou identifiant", example: "Exemple : Gitanga, BR-C07 ou RN1",
@@ -37,6 +41,8 @@ window.I18N = {
     layerError: "Certaines couches de la carte n'ont pas pu être chargées."
   },
   rn: {
+    kProvince: "Intara", kCommune: "Komine", kZone: "Zone", kHill: "Umutumba canke ikaritiye", id: "ID", locatedIn: "Iri muri", centre: "Hagati (lat, lon)", population: "Abantu", share: "{n}% vy'Uburundi", contains: "Irimwo",
+    copyId: "Kopa ID", copyCoords: "Kopa aho iri", copyLink: "Kopa ihuzo", copyCmd: "Kopa itegeko", openOsm: "Raba kuri OpenStreetMap", openGoogle: "Raba kuri Google Maps", download: "Rondera GeoJSON", copied: "Vyakopowe",
     title: "Intara n'amakomine vy'Uburundi", mapLabel: "Ikarata y'Uburundi", language: "Ururimi", country: "Igihugu cose",
     hint: "Intara zifise ibara ryijimye ni zo zifise abantu benshi. Hitamwo intara, uheze uhitemwo komine.",
     search: "Rondera ukoresheje izina canke ID", example: "Akarorero: Gitanga, BR-C07 canke RN1",

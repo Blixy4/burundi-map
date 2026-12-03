@@ -47,7 +47,7 @@ import sys
 import unicodedata
 import urllib.request
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 REPO = "https://raw.githubusercontent.com/Blixy4/burundi-map/main/"
 HERE = os.path.dirname(os.path.abspath(__file__))

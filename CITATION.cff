@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this data or software, please cite it as below."
 title: "Burundi Map: provinces, communes, zones and collines with coordinates"
 type: dataset
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-02
 authors:
   - alias: Blixy4

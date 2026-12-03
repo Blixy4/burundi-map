@@ -3,7 +3,8 @@
 
     python tools/build_images.py
 
-Writes SVG files (GitHub shows them in the README):
+Writes SVG files, and PNG copies when cairosvg is installed. PyPI and pub.dev
+cannot show SVG, so their pages use the PNG copies:
   map-provinces.svg    the 5 provinces (map-provinces-dark.svg for dark pages)
   map-communes.svg     the 42 communes shaded by 2024 population (-dark variant too)
   cli-locate.svg, cli-tree.svg, cli-near.svg, cli-stats.svg
@@ -258,10 +259,19 @@ def main():
         "cli-near.svg": terminal_svg("burundi-m near -3.3822 29.3644 -n 3", run("near", "-3.3822", "29.3644", "-n", "3")),
         "cli-stats.svg": terminal_svg("burundi-m stats", run("stats")),
     })
+    try:
+        import cairosvg  # optional: only needed for the PNG copies
+    except ImportError:
+        cairosvg = None
+        print("cairosvg is not installed: writing SVG only (pip install cairosvg for PNG copies)")
     for name, svg in files.items():
         with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n") as f:
             f.write(svg)
         print("%s: %d bytes" % (name, len(svg.encode("utf-8"))))
+        if cairosvg:
+            png = os.path.join(OUT, name[:-4] + ".png")
+            cairosvg.svg2png(bytestring=svg.encode("utf-8"), write_to=png, scale=1.5)
+            print("%s: %d bytes" % (os.path.basename(png), os.path.getsize(png)))
 
 
 if __name__ == "__main__":

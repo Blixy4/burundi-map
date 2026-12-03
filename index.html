@@ -25,11 +25,14 @@ details{border-top:1px solid var(--line);padding:6px 0}summary{cursor:pointer}ul
 .lake{fill:var(--water);stroke:none;pointer-events:none}.river,.road{fill:none;pointer-events:none}.river{stroke:var(--water);stroke-width:1}
 .road{stroke:var(--road);stroke-width:2}.road.sel{stroke:var(--accent);stroke-width:5}text.rl{fill:var(--road)}
 .layers{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 8px;font-size:13px}.layers label{display:flex;align-items:center;gap:5px;cursor:pointer}.layers input{width:auto;margin:0}
+.card{margin-top:14px;border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg)}.card h2{margin:0}.card .m{margin:0 0 8px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 12px;margin:8px 0}dt{color:var(--muted);font-size:13px}dd{margin:0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}a.btn,.acts button{display:inline-block;color:inherit;text-decoration:none;border:1px solid var(--line);border-radius:7px;padding:6px 10px;background:var(--panel);font-size:14px}a.btn:hover,a.btn:focus-visible{border-color:var(--accent)}
 .key{width:11px;height:11px;border-radius:50%;display:inline-block}.key.sq{border-radius:1px}
 </style></head><body><main>
 <header class="top"><div><h1 id="title"></h1><p class="m" id="total"></p><p class="m" id="source" role="status"></p></div><label class="m"><span id="langLabel"></span> <select id="lang"><option value="en">English</option><option value="fr">Français</option><option value="rn">Ikirundi</option></select></label></header>
 <section><div class="chips"><button id="all"></button><span class="m" id="status" role="status"></span></div><div class="layers"><label><input type="checkbox" data-layer="water"><span class="key" style="background:var(--water)"></span><span data-t="water"></span></label><label><input type="checkbox" data-layer="roads"><span class="key sq" style="background:var(--road)"></span><span data-t="roads"></span></label></div><svg id="map" role="group"></svg><p class="m" id="layerNote" role="status"></p><p class="m" id="hint"></p></section>
-<section><label for="q" class="m" id="qLabel"></label><input id="q" type="search"><div id="results" class="list"></div><div id="info" style="margin-top:14px"></div></section>
+<section><label for="q" class="m" id="qLabel"></label><input id="q" type="search"><div id="results" class="list"></div><div id="detail" aria-live="polite"></div><div id="info" style="margin-top:14px"></div></section>
 <p class="m" id="credit" style="grid-column:1/-1"></p>
 </main>
 <script src="i18n.js"></script>
@@ -78,7 +81,29 @@ function draw(){const e=sel.p&&idx[sel.p],G=e?.c&&shapesOf(e.c);
  if(!e){if(!on.roads)provs.forEach(([id,at])=>label(at,`${idx[id].p.name} (${id})`,s))}else if(!e.c)coms.forEach(([id,at])=>label(at,idx[id].c.name,s));
  mark()}
 function note(){const w=[];if(Object.keys(bad).length)w.push(T('layerError'));$('layerNote').textContent=w.join(' ')}
-function mark(){Object.values(shapes).forEach(s=>s.classList.remove('on','zon'));if(sel.z&&shapes[sel.z]){shapes[sel.z].classList.add('zon');svg.append(shapes[sel.z])}if(sel.h){shapes[sel.h]?.classList.add('on')}}
+function mark(){detail();Object.values(shapes).forEach(s=>s.classList.remove('on','zon'));if(sel.z&&shapes[sel.z]){shapes[sel.z].classList.add('zon');svg.append(shapes[sel.z])}if(sel.h){shapes[sel.h]?.classList.add('on')}}
+function current(){const e=sel.p&&idx[sel.p];if(!e)return null;const{p,c}=e;
+ if(!c)return{o:p,k:'kProvince',trail:[],n:[T('nCommunes',{n:p.communes.length}),T('nZones',{n:p.communes.reduce((a,c)=>a+c.zones.length,0)}),T('nHills',{n:num(p.communes.reduce((a,c)=>a+hills(c),0))})]};
+ const z=sel.z&&c.zones.find(z=>z.id===sel.z),h=z&&sel.h&&z.hills_neighborhoods.find(h=>h.id===sel.h);
+ if(h)return{o:h,k:'kHill',trail:[p.name,c.name,z.name],n:[]};
+ if(z)return{o:z,k:'kZone',trail:[p.name,c.name],n:[T('nHills',{n:z.hills_neighborhoods.length})]};
+ return{o:c,k:'kCommune',trail:[p.name],n:[T('nZones',{n:c.zones.length}),T('nHills',{n:hills(c)})]}}
+function copy(b,text){const done=()=>{const t=b.textContent;b.textContent=T('copied');setTimeout(()=>b.textContent=t,1500)};
+ try{navigator.clipboard.writeText(text).then(done,()=>fallback())}catch(e){fallback()}
+ function fallback(){const t=document.createElement('textarea');t.value=text;document.body.append(t);t.select();try{document.execCommand('copy');done()}catch(e){}t.remove()}}
+function detail(){const B=$('detail'),cur=current();B.replaceChildren();
+ try{history.replaceState(null,'',cur?'#'+cur.o.id:location.pathname+location.search)}catch(e){}
+ if(!cur)return;const{o,k,trail,n}=cur,lat=o.center.latitude,lon=o.center.longitude,pos=`${lat.toFixed(4)}, ${lon.toFixed(4)}`,card=el('div',null,'card'),dl=el('dl');
+ const add=(a,b)=>{if(b)dl.append(el('dt',a),el('dd',b))},pop=o.stats?.population,total=D.provinces.reduce((a,p)=>a+p.stats.population.value,0);
+ card.append(el('h2',o.name),el('p',T(k),'m'));
+ add(T('id'),o.id);add(T('locatedIn'),trail.join(' › '));add(T('centre'),pos);
+ if(pop)add(T('population'),`${num(pop.value)} (${pop.year}), ${T('share',{n:(100*pop.value/total).toLocaleString(lang==='en'?'en-US':'fr-FR',{maximumFractionDigits:1})})}`);
+ add(T('contains'),n.join('. '));card.append(dl);
+ const A=el('div',null,'acts'),btn=(t,f)=>{const b=el('button',t);b.onclick=()=>f(b);A.append(b)},link=(t,href)=>{const a=el('a',t,'btn');a.href=href;a.target='_blank';a.rel='noopener';A.append(a)};
+ btn(T('copyId'),b=>copy(b,o.id));btn(T('copyCoords'),b=>copy(b,`${lat}, ${lon}`));btn(T('copyLink'),b=>copy(b,location.href));btn(T('copyCmd'),b=>copy(b,`burundi-m locate ${o.id}`));
+ link(T('openOsm'),`https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=13/${lat}/${lon}`);link(T('openGoogle'),`https://www.google.com/maps?q=${lat},${lon}`);
+ const dl2=el('a',T('download'),'btn');dl2.href=URL.createObjectURL(new Blob([JSON.stringify({type:'Feature',properties:{id:o.id,name:o.name,kind:k,population:pop?.value??null},geometry:{type:'MultiPolygon',coordinates:o.boundary}})],{type:'application/geo+json'}));dl2.download=o.id+'.geojson';A.append(dl2);
+ card.append(A);B.append(card)}
 const row=(a,b,go)=>{const r=el('button',null,'row');r.append(el('span',a),el('span',b,'m'));r.onclick=go;return r};
 function info(){const B=$('info');B.replaceChildren();const e=sel.p&&idx[sel.p],l=el('div',null,'list');
  if(!e){if(sel.road)B.append(el('h2',T('road',{ref:sel.road})),el('p',T('roadNote'),'m'));B.append(el('h2',T('provinces')),l);D.provinces.forEach(p=>l.append(row(`${p.name} (${p.id})`,T('residents',{n:num(p.stats.population.value)}),()=>show({p:p.id}))));return}
@@ -111,6 +136,6 @@ if(!I18N[lang])lang=I18N[navigator.language?.slice(0,2)]?navigator.language.slic
 $('lang').value=lang;texts();
 $('lang').onchange=()=>{lang=$('lang').value;try{localStorage.setItem('lang',lang)}catch(e){}texts();if(D){info();draw();search()}};
 document.querySelectorAll('[data-layer]').forEach(c=>c.onchange=()=>{on[c.dataset.layer]=c.checked;note();if(D)draw()});
-load('burundi-geo.json',validGeo).then(([d,l])=>{if(!d){failed=true;texts();return}D=d;live=l;index();texts();$('q').oninput=search;$('all').onclick=()=>show();show();search();
+load('burundi-geo.json',validGeo).then(([d,l])=>{if(!d){failed=true;texts();return}D=d;live=l;index();texts();$('q').oninput=search;$('all').onclick=()=>show();{const id=decodeURIComponent(location.hash.slice(1)),hit=S.find(x=>x[0].id===id);show(hit?{...hit[3]}:undefined)}search();
  Object.entries(LAYERS).forEach(([name,ok])=>load(name+'.json',ok).then(([x])=>{if(x)L[name]=x;else bad[name]=true;note();info();draw();search()}))});
 </script></body></html>

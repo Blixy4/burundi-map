@@ -14,11 +14,25 @@
 
 ## Install
 
+The recommended way is pipx, which installs the command in its own isolated space and avoids the `error: externally-managed-environment` that pip gives on Debian, Ubuntu, Mint and other systems whose Python is managed by the system:
+
 ```
-pip install burundi-m
+pipx install burundi-m
 ```
 
-This installs from [PyPI](https://pypi.org/project/burundi-m/). To get the newest code instead, use `pip install git+https://github.com/Blixy4/burundi-map`. Or download the repository and run `pip install .` from its folder. Without installing, run `python burundi.py` from the repository folder instead.
+Install pipx once if you do not have it:
+
+| System | Install pipx |
+|---|---|
+| Debian, Ubuntu, Mint | `sudo apt install pipx`, then `pipx ensurepath` |
+| macOS | `brew install pipx`, then `pipx ensurepath` |
+| Windows | `python -m pip install --user pipx`, then `python -m pipx ensurepath` |
+
+Close and reopen the terminal after `ensurepath`. Upgrade later with `pipx upgrade burundi-m`.
+
+Plain pip also works where the system allows it (Windows, or inside a virtual environment): `pip install burundi-m`. On a system that blocks it, use pipx, or make a virtual environment with `python3 -m venv ~/burundi-env` and run `~/burundi-env/bin/pip install burundi-m`. Avoid `--break-system-packages`.
+
+The package comes from [PyPI](https://pypi.org/project/burundi-m/). To get the newest code instead, use `pipx install git+https://github.com/Blixy4/burundi-map` (or `pip install git+...`). Or download the repository and run `pip install .` from its folder. Without installing, run `python burundi.py` from the repository folder instead.
 
 After changing the code, reinstall with `pip install . --force-reinstall --no-deps`.
 
