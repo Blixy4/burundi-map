@@ -4,8 +4,8 @@
     python tools/build_images.py
 
 Writes SVG files (GitHub shows them in the README):
-  map-provinces.svg    the 5 provinces
-  map-communes.svg     the 42 communes shaded by 2024 population
+  map-provinces.svg    the 5 provinces (map-provinces-dark.svg for dark pages)
+  map-communes.svg     the 42 communes shaded by 2024 population (-dark variant too)
   cli-locate.svg, cli-tree.svg, cli-near.svg, cli-stats.svg
       the output of real burundi-m commands
 
@@ -148,20 +148,34 @@ def path_for(node, proj, tolerance=0.004):
     return "".join(d)
 
 
-PROVINCE_FILL = {"BH": "#9fd2b0", "BJ": "#f2b8a0", "BR": "#a9c4ea", "BT": "#e8d28a", "GT": "#c9b3e0"}
-POP_STEPS = ["#e6f1e0", "#bfe0b8", "#8cc79a", "#55a77f", "#2c7c64", "#17503f"]
+THEMES = {
+    "light": {
+        "bg": "#ffffff", "ink": "#2b2f2d", "sub": "#44504a", "muted": "#5b6b64", "edge": "#ffffff", "outline": "#33413a",
+        "province": {"BH": "#9fd2b0", "BJ": "#f2b8a0", "BR": "#a9c4ea", "BT": "#e8d28a", "GT": "#c9b3e0"},
+        "steps": ["#e6f1e0", "#bfe0b8", "#8cc79a", "#55a77f", "#2c7c64", "#17503f"],
+        "tag_fill": "#ffffff", "tag_halo": "#10241b",
+    },
+    "dark": {
+        "bg": "#18211d", "ink": "#e7efea", "sub": "#b8c8bf", "muted": "#9db0a6", "edge": "#18211d", "outline": "#e7efea",
+        "province": {"BH": "#2f6b52", "BJ": "#a45f4c", "BR": "#4a6ea0", "BT": "#a08a3f", "GT": "#7d5ea3"},
+        "steps": ["#1d3a2d", "#24503c", "#2c664b", "#367e5c", "#43976f", "#7fd1a6"],
+        "tag_fill": "#ffffff", "tag_halo": "#10241b",
+    },
+}
+THEME = THEMES["light"]
 POP_BREAKS = [150000, 250000, 350000, 450000, 600000]
-INK = "#2b2f2d"
+INK = "#2b2f2d"  # kept for the label() default
 
 
 def shade(value):
     for i, limit in enumerate(POP_BREAKS):
         if value < limit:
-            return POP_STEPS[i]
-    return POP_STEPS[-1]
+            return THEME["steps"][i]
+    return THEME["steps"][-1]
 
 
-def label(x, y, text, size=13, weight="500", color=INK, halo=True):
+def label(x, y, text, size=13, weight="500", color=None, halo=True):
+    color = color or THEME["ink"]
     stroke = ' stroke="#ffffff" stroke-width="3" stroke-opacity="0.85" paint-order="stroke"' if halo else ""
     return ('<text x="%.1f" y="%.1f" text-anchor="middle" font-size="%d" font-weight="%s" fill="%s"%s>%s</text>'
             % (x, y, size, weight, color, stroke, escape(text)))
@@ -173,17 +187,17 @@ def map_provinces(data):
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img">'
              % (proj.width, proj.height, proj.width, proj.height),
              "<title>Burundi's 5 provinces</title>",
-             '<rect width="100%" height="100%" fill="#ffffff"/>',
+             '<rect width="100%%" height="100%%" fill="%s"/>' % THEME["bg"],
              '<g font-family="Segoe UI, Helvetica, Arial, sans-serif">']
     for p in provinces:
-        parts.append('<path d="%s" fill="%s" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>'
-                     % (path_for(p, proj), PROVINCE_FILL[p["id"]]))
+        parts.append('<path d="%s" fill="%s" stroke="%s" stroke-width="2" stroke-linejoin="round"/>'
+                     % (path_for(p, proj), THEME["province"][p["id"]], THEME["edge"]))
     for p in provinces:
         x, y = proj.xy(p["center"]["longitude"], p["center"]["latitude"])
         parts.append(label(x, y, p["name"], 15, "600", halo=False))
         pop = p["stats"]["population"]["value"]
-        parts.append(label(x, y + 17, "{:,}".format(pop), 12, "400", "#44504a", halo=False))
-    parts.append(label(proj.width / 2, proj.height - 6, "Burundi: 5 provinces, 42 communes, 2024 census", 12, "400", "#5b6b64", halo=False))
+        parts.append(label(x, y + 17, "{:,}".format(pop), 12, "400", THEME["sub"], halo=False))
+    parts.append(label(proj.width / 2, proj.height - 6, "Burundi: 5 provinces, 42 communes, 2024 census", 12, "400", THEME["muted"], halo=False))
     parts.append("</g></svg>")
     return "\n".join(parts) + "\n"
 
@@ -196,29 +210,33 @@ def map_communes(data):
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img">'
              % (proj.width, proj.height + extra, proj.width, proj.height + extra),
              "<title>Burundi's communes shaded by 2024 census population</title>",
-             '<rect width="100%" height="100%" fill="#ffffff"/>',
+             '<rect width="100%%" height="100%%" fill="%s"/>' % THEME["bg"],
              '<g font-family="Segoe UI, Helvetica, Arial, sans-serif">']
     for c in communes:
         v = c["stats"]["population"]["value"]
-        parts.append('<path d="%s" fill="%s" stroke="#ffffff" stroke-width="1" stroke-linejoin="round"/>'
-                     % (path_for(c, proj), shade(v)))
+        parts.append('<path d="%s" fill="%s" stroke="%s" stroke-width="1" stroke-linejoin="round"/>'
+                     % (path_for(c, proj), shade(v), THEME["edge"]))
     for p in provinces:
-        parts.append('<path d="%s" fill="none" stroke="#33413a" stroke-width="1.6" stroke-linejoin="round"/>'
-                     % path_for(p, proj))
+        parts.append('<path d="%s" fill="none" stroke="%s" stroke-width="1.6" stroke-linejoin="round"/>'
+                     % (path_for(p, proj), THEME["outline"]))
     top = sorted(communes, key=lambda c: -c["stats"]["population"]["value"])[:5]
     for c in top:
         x, y = proj.xy(c["center"]["longitude"], c["center"]["latitude"])
-        parts.append('<text x="%.1f" y="%.1f" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff" stroke="#10241b" stroke-width="3" stroke-opacity="0.7" paint-order="stroke">%s</text>' % (x, y + 4, escape(c["name"])))
+        # The halo is its own element underneath, because not every SVG viewer supports paint-order.
+        for fill, extra_attrs in ((THEME["tag_halo"], ' stroke="%s" stroke-width="3.5" stroke-linejoin="round" stroke-opacity="0.8"' % THEME["tag_halo"]),
+                                  (THEME["tag_fill"], "")):
+            parts.append('<text x="%.1f" y="%.1f" text-anchor="middle" font-size="12" font-weight="600" fill="%s"%s>%s</text>'
+                         % (x, y + 4, fill, extra_attrs, escape(c["name"])))
     # Legend
     names = ["under 150,000", "150,000 to 250,000", "250,000 to 350,000", "350,000 to 450,000", "450,000 to 600,000", "600,000 and over"]
     ly = proj.height + 8
     parts.append(label(24, ly + 10, "Population by commune, 2024 census", 13, "600", halo=False).replace('text-anchor="middle"', 'text-anchor="start"'))
-    for i, (col, name) in enumerate(zip(POP_STEPS, names)):
+    for i, (col, name) in enumerate(zip(THEME["steps"], names)):
         cx = 24 + (i % 3) * 200
         cy = ly + 26 + (i // 3) * 22
-        parts.append('<rect x="%d" y="%d" width="16" height="14" fill="%s" stroke="#33413a" stroke-width="0.5"/>' % (cx, cy, col))
-        parts.append('<text x="%d" y="%d" font-size="12" fill="%s">%s</text>' % (cx + 24, cy + 11, INK, name))
-    parts.append('<text x="24" y="%d" font-size="11" fill="#5b6b64">Preliminary results. Source: ISTEEBU (RGPHAE 2024).</text>' % (proj.height + extra - 12))
+        parts.append('<rect x="%d" y="%d" width="16" height="14" fill="%s" stroke="%s" stroke-width="0.5"/>' % (cx, cy, col, THEME["muted"]))
+        parts.append('<text x="%d" y="%d" font-size="12" fill="%s">%s</text>' % (cx + 24, cy + 11, THEME["ink"], name))
+    parts.append('<text x="24" y="%d" font-size="11" fill="%s">Preliminary results. Source: ISTEEBU (RGPHAE 2024).</text>' % (proj.height + extra - 12, THEME["muted"]))
     parts.append("</g></svg>")
     return "\n".join(parts) + "\n"
 
@@ -226,15 +244,20 @@ def map_communes(data):
 def main():
     os.makedirs(OUT, exist_ok=True)
     data = burundi.load().data
-    files = {
-        "map-provinces.svg": map_provinces(data),
-        "map-communes.svg": map_communes(data),
+    global THEME
+    files = {}
+    for theme, suffix in (("light", ""), ("dark", "-dark")):
+        THEME = THEMES[theme]
+        files["map-provinces%s.svg" % suffix] = map_provinces(data)
+        files["map-communes%s.svg" % suffix] = map_communes(data)
+    THEME = THEMES["light"]
+    files.update({
         "cli-locate.svg": terminal_svg("burundi-m locate -c Nyanza -f", run("locate", "-c", "Nyanza", "-f")),
         "cli-tree.svg": terminal_svg("burundi-m locate -z Mukungu --in BR-C05 -t",
                                      run("locate", "-z", "Mukungu", "--in", "BR-C05", "-t")),
         "cli-near.svg": terminal_svg("burundi-m near -3.3822 29.3644 -n 3", run("near", "-3.3822", "29.3644", "-n", "3")),
         "cli-stats.svg": terminal_svg("burundi-m stats", run("stats")),
-    }
+    })
     for name, svg in files.items():
         with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n") as f:
             f.write(svg)

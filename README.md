@@ -8,7 +8,10 @@
 
 Interactive map and open data for Burundi's new administrative structure, in English, French and Kirundi. One dataset, five ways to use it: a web map, a command-line tool, GeoJSON and CSV exports, and libraries for Python, JavaScript and Dart.
 
-![Burundi's 5 provinces with their 2024 census population](docs/images/map-provinces.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/map-provinces-dark.svg">
+  <img alt="Burundi's 5 provinces with their 2024 census population" src="docs/images/map-provinces.svg">
+</picture>
 
 ## At a glance
 
@@ -29,7 +32,10 @@ Interactive map and open data for Burundi's new administrative structure, in Eng
 
 Communes shaded by population (the same data as the map, drawn by [`tools/build_images.py`](tools/build_images.py)):
 
-![Burundi's communes shaded by 2024 census population](docs/images/map-communes.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/map-communes-dark.svg">
+  <img alt="Burundi's communes shaded by 2024 census population" src="docs/images/map-communes.svg">
+</picture>
 
 The terminal tool, with real output:
 
