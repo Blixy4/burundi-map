@@ -1,6 +1,6 @@
 id,level,name,parent_id,province,commune,zone,latitude,longitude,population,population_year
 BH,province,Buhumuza,,Buhumuza,,,-3.0187,30.5492,2052261,2024
-BH-C01,commune,Butaganzwa,BH,Buhumuza,Butaganzwa,,-3.5371,30.1709,,
+BH-C01,commune,Butaganzwa,BH,Buhumuza,Butaganzwa,,-3.5371,30.1709,109813,2024
 BH-C01-Z01,zone,Bisinde,BH-C01,Buhumuza,Butaganzwa,Bisinde,-3.4777,30.2068,,
 BH-C01-Z01-H01,colline,Bisinde,BH-C01-Z01,Buhumuza,Butaganzwa,Bisinde,-3.501,30.1932,,
 BH-C01-Z01-H02,colline,Bugarama,BH-C01-Z01,Buhumuza,Butaganzwa,Bisinde,-3.5127,30.2096,,
@@ -51,7 +51,7 @@ BH-C01-Z05-H04,colline,Maramvya,BH-C01-Z05,Buhumuza,Butaganzwa,Rugongo,-3.489,30
 BH-C01-Z05-H05,colline,Nyagashubi,BH-C01-Z05,Buhumuza,Butaganzwa,Rugongo,-3.4386,30.0945,,
 BH-C01-Z05-H06,colline,Nyange,BH-C01-Z05,Buhumuza,Butaganzwa,Rugongo,-3.4486,30.1282,,
 BH-C01-Z05-H07,colline,Rugongo,BH-C01-Z05,Buhumuza,Butaganzwa,Rugongo,-3.4458,30.1781,,
-BH-C02,commune,Butihinda,BH,Buhumuza,Butihinda,,-2.5838,30.4359,,
+BH-C02,commune,Butihinda,BH,Buhumuza,Butihinda,,-2.5838,30.4359,434166,2024
 BH-C02-Z01,zone,Butarugera,BH-C02,Buhumuza,Butihinda,Butarugera,-2.6555,30.3755,,
 BH-C02-Z01-H01,colline,Buhorana,BH-C02-Z01,Buhumuza,Butihinda,Butarugera,-2.6227,30.3662,,
 BH-C02-Z01-H02,colline,Kavumu,BH-C02-Z01,Buhumuza,Butihinda,Butarugera,-2.6523,30.3561,,
@@ -161,7 +161,7 @@ BH-C02-Z13-H05,colline,Mibakwe,BH-C02-Z13,Buhumuza,Butihinda,Tura,-2.4434,30.514
 BH-C02-Z13-H06,colline,Mihigo,BH-C02-Z13,Buhumuza,Butihinda,Tura,-2.469,30.4711,,
 BH-C02-Z13-H07,colline,Murama,BH-C02-Z13,Buhumuza,Butihinda,Tura,-2.391,30.4809,,
 BH-C02-Z13-H08,colline,Tura,BH-C02-Z13,Buhumuza,Butihinda,Tura,-2.4086,30.4954,,
-BH-C03,commune,Cankuzo,BH,Buhumuza,Cankuzo,,-3.1049,30.5013,,
+BH-C03,commune,Cankuzo,BH,Buhumuza,Cankuzo,,-3.1049,30.5013,161287,2024
 BH-C03-Z01,zone,Cankuzo,BH-C03,Buhumuza,Cankuzo,Cankuzo,-3.2078,30.5728,,
 BH-C03-Z01-H01,colline,Cankuzo,BH-C03-Z01,Buhumuza,Cankuzo,Cankuzo,-3.2222,30.5582,,
 BH-C03-Z01-H02,colline,Gatungurwe,BH-C03-Z01,Buhumuza,Cankuzo,Cankuzo,-3.1818,30.5851,,
@@ -203,7 +203,7 @@ BH-C03-Z04-H02,colline,Murehe,BH-C03-Z04,Buhumuza,Cankuzo,Minyare,-3.194,30.3964
 BH-C03-Z04-H03,colline,Nyakerera,BH-C03-Z04,Buhumuza,Cankuzo,Minyare,-3.1712,30.5629,,
 BH-C03-Z04-H04,colline,Nyarutiti,BH-C03-Z04,Buhumuza,Cankuzo,Minyare,-3.2089,30.5124,,
 BH-C03-Z04-H05,colline,Rutoke,BH-C03-Z04,Buhumuza,Cankuzo,Minyare,-3.231,30.4791,,
-BH-C04,commune,Gisagara,BH,Buhumuza,Gisagara,,-3.1835,30.7315,,
+BH-C04,commune,Gisagara,BH,Buhumuza,Gisagara,,-3.1835,30.7315,291398,2024
 BH-C04-Z01,zone,Bumba,BH-C04,Buhumuza,Gisagara,Bumba,-3.2423,30.7839,,
 BH-C04-Z01-H01,colline,Budega,BH-C04-Z01,Buhumuza,Gisagara,Bumba,-3.2567,30.7289,,
 BH-C04-Z01-H02,colline,Bumba,BH-C04-Z01,Buhumuza,Gisagara,Bumba,-3.253,30.8143,,
@@ -271,7 +271,7 @@ BH-C04-Z09-H02,colline,Misugi,BH-C04-Z09,Buhumuza,Gisagara,Twinkwavu,-3.3337,30.
 BH-C04-Z09-H03,colline,Nyagisovu,BH-C04-Z09,Buhumuza,Gisagara,Twinkwavu,-3.3159,30.6151,,
 BH-C04-Z09-H04,colline,Nyakuguma,BH-C04-Z09,Buhumuza,Gisagara,Twinkwavu,-3.251,30.637,,
 BH-C04-Z09-H05,colline,Twinkwavu,BH-C04-Z09,Buhumuza,Gisagara,Twinkwavu,-3.2774,30.6694,,
-BH-C05,commune,Gisuru,BH,Buhumuza,Gisuru,,-3.5313,30.3708,,
+BH-C05,commune,Gisuru,BH,Buhumuza,Gisuru,,-3.5313,30.3708,337649,2024
 BH-C05-Z01,zone,Gisuru,BH-C05,Buhumuza,Gisuru,Gisuru,-3.4258,30.5013,,
 BH-C05-Z01-H01,colline,Bugama,BH-C05-Z01,Buhumuza,Gisuru,Gisuru,-3.3647,30.4915,,
 BH-C05-Z01-H02,colline,Bunyambo,BH-C05-Z01,Buhumuza,Gisuru,Gisuru,-3.451,30.5418,,
@@ -364,7 +364,7 @@ BH-C05-Z08-H05,colline,Nkurubuye,BH-C05-Z08,Buhumuza,Gisuru,Rukobe,-3.5053,30.49
 BH-C05-Z08-H06,colline,Nyarumanga,BH-C05-Z08,Buhumuza,Gisuru,Rukobe,-3.5417,30.4509,,
 BH-C05-Z08-H07,colline,Rukobe,BH-C05-Z08,Buhumuza,Gisuru,Rukobe,-3.4974,30.4808,,
 BH-C05-Z08-H08,colline,Rutonde,BH-C05-Z08,Buhumuza,Gisuru,Rukobe,-3.504,30.4486,,
-BH-C06,commune,Muyinga,BH,Buhumuza,Muyinga,,-2.9062,30.3319,,
+BH-C06,commune,Muyinga,BH,Buhumuza,Muyinga,,-2.9062,30.3319,495927,2024
 BH-C06-Z01,zone,Bwasare,BH-C06,Buhumuza,Muyinga,Bwasare,-2.8368,30.1939,,
 BH-C06-Z01-H01,colline,Butirabura,BH-C06-Z01,Buhumuza,Muyinga,Bwasare,-2.8558,30.2073,,
 BH-C06-Z01-H02,colline,Bwasare,BH-C06-Z01,Buhumuza,Muyinga,Bwasare,-2.8234,30.2107,,
@@ -516,7 +516,7 @@ BH-C06-Z16-H05,colline,Migongo,BH-C06-Z16,Buhumuza,Muyinga,Rugari,-2.7495,30.371
 BH-C06-Z16-H06,colline,Rugari,BH-C06-Z16,Buhumuza,Muyinga,Rugari,-2.7245,30.4052,,
 BH-C06-Z16-H07,colline,Rutoke,BH-C06-Z16,Buhumuza,Muyinga,Rugari,-2.7515,30.4118,,
 BH-C06-Z16-H08,colline,Ruyiyi,BH-C06-Z16,Buhumuza,Muyinga,Rugari,-2.7629,30.3809,,
-BH-C07,commune,Ruyigi,BH,Buhumuza,Ruyigi,,-3.3568,30.2661,,
+BH-C07,commune,Ruyigi,BH,Buhumuza,Ruyigi,,-3.3568,30.2661,222021,2024
 BH-C07-Z01,zone,Busoro,BH-C07,Buhumuza,Ruyigi,Busoro,-3.2667,30.4075,,
 BH-C07-Z01-H01,colline,Busoro,BH-C07-Z01,Buhumuza,Ruyigi,Busoro,-3.2396,30.3928,,
 BH-C07-Z01-H02,colline,Gasenyi,BH-C07-Z01,Buhumuza,Ruyigi,Busoro,-3.2732,30.3943,,
@@ -581,7 +581,7 @@ BH-C07-Z09-H09,colline,Quartier Gasanda,BH-C07-Z09,Buhumuza,Ruyigi,Ruyigi,-3.481
 BH-C07-Z09-H10,colline,Quartier Kinyabakecuru,BH-C07-Z09,Buhumuza,Ruyigi,Ruyigi,-3.4637,30.2413,,
 BH-C07-Z09-H11,colline,Quartier Sanzu,BH-C07-Z09,Buhumuza,Ruyigi,Ruyigi,-3.4667,30.2506,,
 BJ,province,Bujumbura,,Bujumbura,,,-3.19,29.3858,3353555,2024
-BJ-C01,commune,Bubanza,BJ,Bujumbura,Bubanza,,-3.0395,29.4154,,
+BJ-C01,commune,Bubanza,BJ,Bujumbura,Bubanza,,-3.0395,29.4154,242978,2024
 BJ-C01-Z01,zone,Bubanza,BJ-C01,Bujumbura,Bubanza,Bubanza,-3.0856,29.3958,,
 BJ-C01-Z01-H01,colline,Quartier Bubanza,BJ-C01-Z01,Bujumbura,Bubanza,Bubanza,-3.0803,29.3893,,
 BJ-C01-Z01-H02,colline,Quartier Buhororo,BJ-C01-Z01,Bujumbura,Bubanza,Bubanza,-3.077,29.419,,
@@ -641,7 +641,7 @@ BJ-C01-Z08-H02,colline,Ntamba,BJ-C01-Z08,Bujumbura,Bubanza,Ntamba,-2.9853,29.416
 BJ-C01-Z08-H03,colline,Rugeyo,BJ-C01-Z08,Bujumbura,Bubanza,Ntamba,-2.9634,29.4523,,
 BJ-C01-Z08-H04,colline,Rusekabuye,BJ-C01-Z08,Bujumbura,Bubanza,Ntamba,-2.9846,29.4442,,
 BJ-C01-Z08-H05,colline,Rushiha,BJ-C01-Z08,Bujumbura,Bubanza,Ntamba,-2.9747,29.4003,,
-BJ-C02,commune,Bukinanyana,BJ,Bujumbura,Bukinanyana,,-2.9449,29.341,,
+BJ-C02,commune,Bukinanyana,BJ,Bujumbura,Bukinanyana,,-2.9449,29.341,269547,2024
 BJ-C02-Z01,zone,Buganda,BJ-C02,Bujumbura,Bukinanyana,Buganda,-2.9672,29.198,,
 BJ-C02-Z01-H01,colline,Cunyu,BJ-C02-Z01,Bujumbura,Bukinanyana,Buganda,-2.9424,29.2188,,
 BJ-C02-Z01-H02,colline,Gasenyi,BJ-C02-Z01,Bujumbura,Bukinanyana,Buganda,-2.9621,29.2029,,
@@ -702,7 +702,7 @@ BJ-C02-Z09-H02,colline,Nyampinda,BJ-C02-Z09,Bujumbura,Bukinanyana,Rusenda,-2.808
 BJ-C02-Z09-H03,colline,Nyangwe,BJ-C02-Z09,Bujumbura,Bukinanyana,Rusenda,-2.8146,29.2644,,
 BJ-C02-Z09-H04,colline,Rusenda,BJ-C02-Z09,Bujumbura,Bukinanyana,Rusenda,-2.8301,29.2986,,
 BJ-C02-Z09-H05,colline,Shimwe,BJ-C02-Z09,Bujumbura,Bukinanyana,Rusenda,-2.854,29.3006,,
-BJ-C03,commune,Cibitoke,BJ,Bujumbura,Cibitoke,,-2.8378,29.1549,,
+BJ-C03,commune,Cibitoke,BJ,Bujumbura,Cibitoke,,-2.8378,29.1549,260776,2024
 BJ-C03-Z01,zone,Buhindo,BJ-C03,Bujumbura,Cibitoke,Buhindo,-2.8228,29.2069,,
 BJ-C03-Z01-H01,colline,Buhindo,BJ-C03-Z01,Bujumbura,Cibitoke,Buhindo,-2.8254,29.1916,,
 BJ-C03-Z01-H02,colline,Butega,BJ-C03-Z01,Bujumbura,Cibitoke,Buhindo,-2.846,29.2199,,
@@ -747,7 +747,7 @@ BJ-C03-Z07-H02,colline,Gicaca,BJ-C03-Z07,Bujumbura,Cibitoke,Rukana,-2.7727,29.08
 BJ-C03-Z07-H03,colline,Musenyi,BJ-C03-Z07,Bujumbura,Cibitoke,Rukana,-2.7598,29.078,,
 BJ-C03-Z07-H04,colline,Ruhwa,BJ-C03-Z07,Bujumbura,Cibitoke,Rukana,-2.7513,29.0538,,
 BJ-C03-Z07-H05,colline,Rukana,BJ-C03-Z07,Bujumbura,Cibitoke,Rukana,-2.7934,29.0283,,
-BJ-C04,commune,Isare,BJ,Bujumbura,Isare,,-3.3389,29.5324,,
+BJ-C04,commune,Isare,BJ,Bujumbura,Isare,,-3.3389,29.5324,149273,2024
 BJ-C04-Z01,zone,Kibuye,BJ-C04,Bujumbura,Isare,Kibuye,-3.4002,29.5086,,
 BJ-C04-Z01-H01,colline,Buyimba,BJ-C04-Z01,Bujumbura,Isare,Kibuye,-3.3837,29.5123,,
 BJ-C04-Z01-H02,colline,Kibuye,BJ-C04-Z01,Bujumbura,Isare,Kibuye,-3.4086,29.5246,,
@@ -797,7 +797,7 @@ BJ-C04-Z07-H04,colline,Mugomere,BJ-C04-Z07,Bujumbura,Isare,Ryarusera,-3.3415,29.
 BJ-C04-Z07-H05,colline,Muhweza,BJ-C04-Z07,Bujumbura,Isare,Ryarusera,-3.3763,29.5717,,
 BJ-C04-Z07-H06,colline,Mwura,BJ-C04-Z07,Bujumbura,Isare,Ryarusera,-3.3759,29.5456,,
 BJ-C04-Z07-H07,colline,Zinga,BJ-C04-Z07,Bujumbura,Isare,Ryarusera,-3.3401,29.5508,,
-BJ-C05,commune,Mpanda,BJ,Bujumbura,Mpanda,,-3.2052,29.385,,
+BJ-C05,commune,Mpanda,BJ,Bujumbura,Mpanda,,-3.2052,29.385,362261,2024
 BJ-C05-Z01,zone,Buringa,BJ-C05,Bujumbura,Mpanda,Buringa,-3.242,29.2871,,
 BJ-C05-Z01-H01,colline,Buringa,BJ-C05-Z01,Bujumbura,Mpanda,Buringa,-3.2784,29.2881,,
 BJ-C05-Z01-H02,colline,Mpanda,BJ-C05-Z01,Bujumbura,Mpanda,Buringa,-3.1964,29.3608,,
@@ -854,7 +854,7 @@ BJ-C05-Z09-H03,colline,Kayange,BJ-C05-Z09,Bujumbura,Mpanda,Rugazi,-3.2414,29.443
 BJ-C05-Z09-H04,colline,Kibuye,BJ-C05-Z09,Bujumbura,Mpanda,Rugazi,-3.1926,29.4863,,
 BJ-C05-Z09-H05,colline,Nyenkarange,BJ-C05-Z09,Bujumbura,Mpanda,Rugazi,-3.231,29.5024,,
 BJ-C05-Z09-H06,colline,Rugazi,BJ-C05-Z09,Bujumbura,Mpanda,Rugazi,-3.2184,29.4703,,
-BJ-C06,commune,Mugere,BJ,Bujumbura,Mugere,,-3.4998,29.3444,,
+BJ-C06,commune,Mugere,BJ,Bujumbura,Mugere,,-3.4998,29.3444,512881,2024
 BJ-C06-Z01,zone,Buhanda,BJ-C06,Bujumbura,Mugere,Buhanda,-3.4951,29.4328,,
 BJ-C06-Z01-H01,colline,Bugongo,BJ-C06-Z01,Bujumbura,Mugere,Buhanda,-3.4865,29.4283,,
 BJ-C06-Z01-H02,colline,Buhanda,BJ-C06-Z01,Bujumbura,Mugere,Buhanda,-3.5093,29.4526,,
@@ -927,7 +927,7 @@ BJ-C06-Z11-H02,colline,Mugere,BJ-C06-Z11,Bujumbura,Mugere,Ruziba,-3.4737,29.3627
 BJ-C06-Z11-H03,colline,Ngabwe,BJ-C06-Z11,Bujumbura,Mugere,Ruziba,-3.452,29.3417,,
 BJ-C06-Z11-H04,colline,Nyabugete,BJ-C06-Z11,Bujumbura,Mugere,Ruziba,-3.4588,29.2852,,
 BJ-C06-Z11-H05,colline,Ruziba,BJ-C06-Z11,Bujumbura,Mugere,Ruziba,-3.4677,29.3569,,
-BJ-C07,commune,Mugina,BJ,Bujumbura,Mugina,,-2.7136,29.2017,,
+BJ-C07,commune,Mugina,BJ,Bujumbura,Mugina,,-2.7136,29.2017,225284,2024
 BJ-C07-Z01,zone,Buhoro,BJ-C07,Bujumbura,Mugina,Buhoro,-2.724,29.1799,,
 BJ-C07-Z01-H01,colline,Buhoro,BJ-C07-Z01,Bujumbura,Mugina,Buhoro,-2.7218,29.1836,,
 BJ-C07-Z01-H02,colline,Busesa,BJ-C07-Z01,Bujumbura,Mugina,Buhoro,-2.7515,29.1896,,
@@ -983,7 +983,7 @@ BJ-C07-Z09,zone,Ruziba,BJ-C07,Bujumbura,Mugina,Ruziba,-2.6945,29.0971,,
 BJ-C07-Z09-H01,colline,Camakombe,BJ-C07-Z09,Bujumbura,Mugina,Ruziba,-2.712,29.06,,
 BJ-C07-Z09-H02,colline,Rushima,BJ-C07-Z09,Bujumbura,Mugina,Ruziba,-2.7084,29.0821,,
 BJ-C07-Z09-H03,colline,Ruziba,BJ-C07-Z09,Bujumbura,Mugina,Ruziba,-2.6909,29.0966,,
-BJ-C08,commune,Muhuta,BJ,Bujumbura,Muhuta,,-3.6747,29.3734,,
+BJ-C08,commune,Muhuta,BJ,Bujumbura,Muhuta,,-3.6747,29.3734,117061,2024
 BJ-C08-Z01,zone,Bugarama,BJ-C08,Bujumbura,Muhuta,Bugarama,-3.6942,29.3791,,
 BJ-C08-Z01-H01,colline,Bugarama,BJ-C08-Z01,Bujumbura,Muhuta,Bugarama,-3.7008,29.3537,,
 BJ-C08-Z01-H02,colline,Kagona,BJ-C08-Z01,Bujumbura,Muhuta,Bugarama,-3.6982,29.373,,
@@ -1030,7 +1030,7 @@ BJ-C08-Z07-H05,colline,Murago,BJ-C08-Z07,Bujumbura,Muhuta,Rutongo,-3.6359,29.482
 BJ-C08-Z07-H06,colline,Rutongo,BJ-C08-Z07,Bujumbura,Muhuta,Rutongo,-3.6131,29.4598,,
 BJ-C08-Z07-H07,colline,Ruyobera,BJ-C08-Z07,Bujumbura,Muhuta,Rutongo,-3.6403,29.4295,,
 BJ-C08-Z07-H08,colline,Sakonga,BJ-C08-Z07,Bujumbura,Muhuta,Rutongo,-3.6532,29.4611,,
-BJ-C09,commune,Mukaza,BJ,Bujumbura,Mukaza,,-3.392,29.3806,,
+BJ-C09,commune,Mukaza,BJ,Bujumbura,Mukaza,,-3.392,29.3806,168829,2024
 BJ-C09-Z01,zone,Buyenzi,BJ-C09,Bujumbura,Mukaza,Buyenzi,-3.375,29.3496,,
 BJ-C09-Z01-H01,colline,Quartier Kanzigiri,BJ-C09-Z01,Bujumbura,Mukaza,Buyenzi,-3.3792,29.3405,,
 BJ-C09-Z01-H02,colline,Quartier Ruvumera,BJ-C09-Z01,Bujumbura,Mukaza,Buyenzi,-3.3699,29.3554,,
@@ -1059,7 +1059,7 @@ BJ-C09-Z05-H01,colline,Quartier Mugoboka,BJ-C09-Z05,Bujumbura,Mukaza,Nyakabiga,-
 BJ-C09-Z05-H02,colline,Quartier Mutanga,BJ-C09-Z05,Bujumbura,Mukaza,Nyakabiga,-3.3816,29.3908,,
 BJ-C09-Z05-H03,colline,Quartier Nyakabiga,BJ-C09-Z05,Bujumbura,Mukaza,Nyakabiga,-3.3739,29.3776,,
 BJ-C09-Z05-H04,colline,Quartier Rumuri,BJ-C09-Z05,Bujumbura,Mukaza,Nyakabiga,-3.3762,29.3829,,
-BJ-C10,commune,Ntahangwa,BJ,Bujumbura,Ntahangwa,,-3.3586,29.3423,,
+BJ-C10,commune,Ntahangwa,BJ,Bujumbura,Ntahangwa,,-3.3586,29.3423,927907,2024
 BJ-C10-Z01,zone,Benga,BJ-C10,Bujumbura,Ntahangwa,Benga,-3.3319,29.4527,,
 BJ-C10-Z01-H01,colline,Benga,BJ-C10-Z01,Bujumbura,Ntahangwa,Benga,-3.3119,29.4453,,
 BJ-C10-Z01-H02,colline,Karunga,BJ-C10-Z01,Bujumbura,Ntahangwa,Benga,-3.3375,29.4699,,
@@ -1169,7 +1169,7 @@ BJ-C10-Z13-H02,colline,Quartier Kagera,BJ-C10-Z13,Bujumbura,Ntahangwa,Rukaramu,-
 BJ-C10-Z13-H03,colline,Quartier Kajaga,BJ-C10-Z13,Bujumbura,Ntahangwa,Rukaramu,-3.3514,29.3202,,
 BJ-C10-Z13-H04,colline,Quartier Kinyinya,BJ-C10-Z13,Bujumbura,Ntahangwa,Rukaramu,-3.3508,29.3086,,
 BJ-C10-Z13-H05,colline,Quartier Ruvyagira,BJ-C10-Z13,Bujumbura,Ntahangwa,Rukaramu,-3.3072,29.2932,,
-BJ-C11,commune,Rwibaga,BJ,Bujumbura,Rwibaga,,-3.5295,29.531,,
+BJ-C11,commune,Rwibaga,BJ,Bujumbura,Rwibaga,,-3.5295,29.531,116758,2024
 BJ-C11-Z01,zone,Bikanka,BJ-C11,Bujumbura,Rwibaga,Bikanka,-3.5343,29.5628,,
 BJ-C11-Z01-H01,colline,Bikanka,BJ-C11-Z01,Bujumbura,Rwibaga,Bikanka,-3.5436,29.5518,,
 BJ-C11-Z01-H02,colline,Kigozi,BJ-C11-Z01,Bujumbura,Rwibaga,Bikanka,-3.5139,29.5626,,
@@ -1223,7 +1223,7 @@ BJ-C11-Z10-H01,colline,Mutobo,BJ-C11-Z10,Bujumbura,Rwibaga,Rukina,-3.5423,29.502
 BJ-C11-Z10-H02,colline,Ruhororo,BJ-C11-Z10,Bujumbura,Rwibaga,Rukina,-3.5507,29.5332,,
 BJ-C11-Z10-H03,colline,Rukina,BJ-C11-Z10,Bujumbura,Rwibaga,Rukina,-3.5159,29.5064,,
 BR,province,Burunga,,Burunga,,,-4.0121,29.7799,2118551,2024
-BR-C01,commune,Bururi,BR,Burunga,Bururi,,-3.9435,29.6913,,
+BR-C01,commune,Bururi,BR,Burunga,Bururi,,-3.9435,29.6913,189958,2024
 BR-C01-Z01,zone,Bamba,BR-C01,Burunga,Bururi,Bamba,-3.9398,29.7673,,
 BR-C01-Z01-H01,colline,Jungwe,BR-C01-Z01,Burunga,Bururi,Bamba,-3.9492,29.7567,,
 BR-C01-Z01-H02,colline,Kagwa,BR-C01-Z01,Burunga,Bururi,Bamba,-3.9188,29.7569,,
@@ -1307,7 +1307,7 @@ BR-C01-Z12-H03,colline,Karirimvya,BR-C01-Z12,Burunga,Bururi,Vyanda,-4.0824,29.55
 BR-C01-Z12-H04,colline,Migera,BR-C01-Z12,Burunga,Bururi,Vyanda,-4.0741,29.5835,,
 BR-C01-Z12-H05,colline,Nyakabenga,BR-C01-Z12,Burunga,Bururi,Vyanda,-4.1197,29.5986,,
 BR-C01-Z12-H06,colline,Rweza,BR-C01-Z12,Burunga,Bururi,Vyanda,-4.1138,29.6115,,
-BR-C02,commune,Makamba,BR,Burunga,Makamba,,-4.1926,29.9173,,
+BR-C02,commune,Makamba,BR,Burunga,Makamba,,-4.1926,29.9173,370637,2024
 BR-C02-Z01,zone,Bukeye,BR-C02,Burunga,Makamba,Bukeye,-4.2965,29.936,,
 BR-C02-Z01-H01,colline,Bukeye,BR-C02-Z01,Burunga,Makamba,Bukeye,-4.2967,29.9118,,
 BR-C02-Z01-H02,colline,Busoro,BR-C02-Z01,Burunga,Makamba,Bukeye,-4.3255,29.9322,,
@@ -1416,7 +1416,7 @@ BR-C02-Z15,zone,Nyange,BR-C02,Burunga,Makamba,Nyange,-4.1449,29.8857,,
 BR-C02-Z15-H01,colline,Mihongo,BR-C02-Z15,Burunga,Makamba,Nyange,-4.128,29.9064,,
 BR-C02-Z15-H02,colline,Ndago,BR-C02-Z15,Burunga,Makamba,Nyange,-4.1586,29.8647,,
 BR-C02-Z15-H03,colline,Ruremba,BR-C02-Z15,Burunga,Makamba,Nyange,-4.1534,29.8929,,
-BR-C03,commune,Matana,BR,Burunga,Matana,,-3.7349,29.7025,,
+BR-C03,commune,Matana,BR,Burunga,Matana,,-3.7349,29.7025,195269,2024
 BR-C03-Z01,zone,Gasibe,BR-C03,Burunga,Matana,Gasibe,-3.6996,29.737,,
 BR-C03-Z01-H01,colline,Bitezi,BR-C03-Z01,Burunga,Matana,Gasibe,-3.7348,29.74,,
 BR-C03-Z01-H02,colline,Gitanga,BR-C03-Z01,Burunga,Matana,Gasibe,-3.6842,29.7318,,
@@ -1495,7 +1495,7 @@ BR-C03-Z15-H02,colline,Kirinzi,BR-C03-Z15,Burunga,Matana,Vyuya,-3.6757,29.623,,
 BR-C03-Z15-H03,colline,Mugomera,BR-C03-Z15,Burunga,Matana,Vyuya,-3.7296,29.6429,,
 BR-C03-Z15-H04,colline,Nyakimonyi,BR-C03-Z15,Burunga,Matana,Vyuya,-3.6433,29.6365,,
 BR-C03-Z15-H05,colline,Vyuya,BR-C03-Z15,Burunga,Matana,Vyuya,-3.6826,29.6642,,
-BR-C04,commune,Musongati,BR,Burunga,Musongati,,-3.819,30.1578,,
+BR-C04,commune,Musongati,BR,Burunga,Musongati,,-3.819,30.1578,336347,2024
 BR-C04-Z01,zone,Butezi,BR-C04,Burunga,Musongati,Butezi,-3.8471,30.2415,,
 BR-C04-Z01-H01,colline,Buhogo,BR-C04-Z01,Burunga,Musongati,Butezi,-3.8002,30.2324,,
 BR-C04-Z01-H02,colline,Butezi,BR-C04-Z01,Burunga,Musongati,Butezi,-3.8667,30.243,,
@@ -1598,7 +1598,7 @@ BR-C04-Z12-H05,colline,Nyangazi,BR-C04-Z12,Burunga,Musongati,Shanga,-3.8775,30.0
 BR-C04-Z12-H06,colline,Nyanza,BR-C04-Z12,Burunga,Musongati,Shanga,-3.8073,30.0249,,
 BR-C04-Z12-H07,colline,Rugunga,BR-C04-Z12,Burunga,Musongati,Shanga,-3.8693,30.0436,,
 BR-C04-Z12-H08,colline,Shanga,BR-C04-Z12,Burunga,Musongati,Shanga,-3.8239,30.0649,,
-BR-C05,commune,Nyanza,BR,Burunga,Nyanza,,-4.2645,29.6256,,
+BR-C05,commune,Nyanza,BR,Burunga,Nyanza,,-4.2645,29.6256,369669,2024
 BR-C05-Z01,zone,Gishiha,BR-C05,Burunga,Nyanza,Gishiha,-4.0984,29.7038,,
 BR-C05-Z01-H01,colline,Jongwe,BR-C05-Z01,Burunga,Nyanza,Gishiha,-4.1181,29.6896,,
 BR-C05-Z01-H02,colline,Kiyazi,BR-C05-Z01,Burunga,Nyanza,Gishiha,-4.0877,29.7331,,
@@ -1694,7 +1694,7 @@ BR-C05-Z13-H04,colline,Mbizi,BR-C05-Z13,Burunga,Nyanza,Vugizo,-4.2176,29.7057,,
 BR-C05-Z13-H05,colline,Mugu,BR-C05-Z13,Burunga,Nyanza,Vugizo,-4.1636,29.6952,,
 BR-C05-Z13-H06,colline,Nyamirinzi,BR-C05-Z13,Burunga,Nyanza,Vugizo,-4.2101,29.6815,,
 BR-C05-Z13-H07,colline,Rabiro,BR-C05-Z13,Burunga,Nyanza,Vugizo,-4.1886,29.7098,,
-BR-C06,commune,Rumonge,BR,Burunga,Rumonge,,-3.9812,29.4319,,
+BR-C06,commune,Rumonge,BR,Burunga,Rumonge,,-3.9812,29.4319,429237,2024
 BR-C06-Z01,zone,Buruhukiro,BR-C06,Burunga,Rumonge,Buruhukiro,-3.9977,29.5047,,
 BR-C06-Z01-H01,colline,Gitwe,BR-C06-Z01,Burunga,Rumonge,Buruhukiro,-4.0085,29.5069,,
 BR-C06-Z01-H02,colline,Karagara,BR-C06-Z01,Burunga,Rumonge,Buruhukiro,-4.0266,29.5094,,
@@ -1777,7 +1777,7 @@ BR-C06-Z13-H03,colline,Gitaba,BR-C06-Z13,Burunga,Rumonge,Rusabagi,-3.8434,29.461
 BR-C06-Z13-H04,colline,Gitongwe,BR-C06-Z13,Burunga,Rumonge,Rusabagi,-3.8663,29.4566,,
 BR-C06-Z13-H05,colline,Murara,BR-C06-Z13,Burunga,Rumonge,Rusabagi,-3.8194,29.4896,,
 BR-C06-Z13-H06,colline,Murenge,BR-C06-Z13,Burunga,Rumonge,Rusabagi,-3.8689,29.4809,,
-BR-C07,commune,Rutana,BR,Burunga,Rutana,,-3.9337,29.961,,
+BR-C07,commune,Rutana,BR,Burunga,Rutana,,-3.9337,29.961,227434,2024
 BR-C07-Z01,zone,Bukemba,BR-C07,Burunga,Rutana,Bukemba,-4.0165,30.1341,,
 BR-C07-Z01-H01,colline,Bukemba,BR-C07-Z01,Burunga,Rutana,Bukemba,-4.0203,30.0565,,
 BR-C07-Z01-H02,colline,Gihofi,BR-C07-Z01,Burunga,Rutana,Bukemba,-4.0303,30.1753,,
@@ -1866,7 +1866,7 @@ BR-C07-Z09-H14,colline,Quartier Rongero,BR-C07-Z09,Burunga,Rutana,Rutana,-3.9379
 BR-C07-Z09-H15,colline,Rushungura,BR-C07-Z09,Burunga,Rutana,Rutana,-3.9051,30.0196,,
 BR-C07-Z09-H16,colline,Shoti,BR-C07-Z09,Burunga,Rutana,Rutana,-3.8905,29.9996,,
 BT,province,Butanyerera,,Butanyerera,,,-2.8066,29.9275,2530206,2024
-BT-C01,commune,Busoni,BT,Butanyerera,Busoni,,-2.5448,30.2891,,
+BT-C01,commune,Busoni,BT,Butanyerera,Busoni,,-2.5448,30.2891,357991,2024
 BT-C01-Z01,zone,Baziro,BT-C01,Butanyerera,Busoni,Baziro,-2.6538,30.2424,,
 BT-C01-Z01-H01,colline,Baziro,BT-C01-Z01,Butanyerera,Busoni,Baziro,-2.6653,30.2579,,
 BT-C01-Z01-H02,colline,Bucana,BT-C01-Z01,Butanyerera,Busoni,Baziro,-2.631,30.2509,,
@@ -1968,7 +1968,7 @@ BT-C01-Z15-H01,colline,Bigombo,BT-C01-Z15,Butanyerera,Busoni,Shore,-2.5876,30.27
 BT-C01-Z15-H02,colline,Coga,BT-C01-Z15,Butanyerera,Busoni,Shore,-2.5493,30.3002,,
 BT-C01-Z15-H03,colline,Santunda,BT-C01-Z15,Butanyerera,Busoni,Shore,-2.6012,30.2921,,
 BT-C01-Z15-H04,colline,Shore,BT-C01-Z15,Butanyerera,Busoni,Shore,-2.5565,30.3119,,
-BT-C02,commune,Kayanza,BT,Butanyerera,Kayanza,,-2.9084,29.5966,,
+BT-C02,commune,Kayanza,BT,Butanyerera,Kayanza,,-2.9084,29.5966,332433,2024
 BT-C02-Z01,zone,Jene,BT-C02,Butanyerera,Kayanza,Jene,-2.8419,29.5893,,
 BT-C02-Z01-H01,colline,Jene,BT-C02-Z01,Butanyerera,Kayanza,Jene,-2.8563,29.6175,,
 BT-C02-Z01-H02,colline,Kibuba,BT-C02-Z01,Butanyerera,Kayanza,Jene,-2.8304,29.5881,,
@@ -2092,7 +2092,7 @@ BT-C02-Z12-H04,colline,Mpfunda,BT-C02-Z12,Butanyerera,Kayanza,Rwegura,-2.9407,29
 BT-C02-Z12-H05,colline,Muganza,BT-C02-Z12,Butanyerera,Kayanza,Rwegura,-2.9255,29.5542,,
 BT-C02-Z12-H06,colline,Rwagongwe,BT-C02-Z12,Butanyerera,Kayanza,Rwegura,-2.8954,29.5565,,
 BT-C02-Z12-H07,colline,Rwegura,BT-C02-Z12,Butanyerera,Kayanza,Rwegura,-2.9184,29.5239,,
-BT-C03,commune,Kiremba,BT,Butanyerera,Kiremba,,-2.7812,29.9506,,
+BT-C03,commune,Kiremba,BT,Butanyerera,Kiremba,,-2.7812,29.9506,292027,2024
 BT-C03-Z01,zone,Birambi,BT-C03,Butanyerera,Kiremba,Birambi,-2.7991,29.8926,,
 BT-C03-Z01-H01,colline,Buhigiranka,BT-C03-Z01,Butanyerera,Kiremba,Birambi,-2.7866,29.8723,,
 BT-C03-Z01-H02,colline,Gashingwe,BT-C03-Z01,Butanyerera,Kiremba,Birambi,-2.823,29.9115,,
@@ -2203,7 +2203,7 @@ BT-C03-Z10-H08,colline,Mubungere,BT-C03-Z10,Butanyerera,Kiremba,Nyamurenza,-2.77
 BT-C03-Z10-H09,colline,Mugende,BT-C03-Z10,Butanyerera,Kiremba,Nyamurenza,-2.8461,29.8627,,
 BT-C03-Z10-H10,colline,Nyabikenke,BT-C03-Z10,Butanyerera,Kiremba,Nyamurenza,-2.7933,29.8518,,
 BT-C03-Z10-H11,colline,Nyarusange,BT-C03-Z10,Butanyerera,Kiremba,Nyamurenza,-2.8463,29.8856,,
-BT-C04,commune,Kirundo,BT,Butanyerera,Kirundo,,-2.5558,30.0469,,
+BT-C04,commune,Kirundo,BT,Butanyerera,Kirundo,,-2.5558,30.0469,478492,2024
 BT-C04-Z01,zone,Bugabira,BT-C04,Butanyerera,Kirundo,Bugabira,-2.4357,30.0267,,
 BT-C04-Z01-H01,colline,Gacamirindi,BT-C04-Z01,Butanyerera,Kirundo,Bugabira,-2.4457,30.0149,,
 BT-C04-Z01-H02,colline,Ntaho,BT-C04-Z01,Butanyerera,Kirundo,Bugabira,-2.433,30.0421,,
@@ -2364,7 +2364,7 @@ BT-C04-Z20-H06,colline,Nyabikenke,BT-C04-Z20,Butanyerera,Kirundo,Vumbi,-2.7409,3
 BT-C04-Z20-H07,colline,Rwimanzovu,BT-C04-Z20,Butanyerera,Kirundo,Vumbi,-2.7317,30.1197,,
 BT-C04-Z20-H08,colline,Shororo,BT-C04-Z20,Butanyerera,Kirundo,Vumbi,-2.7672,30.1092,,
 BT-C04-Z20-H09,colline,Vumbi,BT-C04-Z20,Butanyerera,Kirundo,Vumbi,-2.7228,30.1027,,
-BT-C05,commune,Matongo,BT,Butanyerera,Matongo,,-3.0982,29.6519,,
+BT-C05,commune,Matongo,BT,Butanyerera,Matongo,,-3.0982,29.6519,265900,2024
 BT-C05-Z01,zone,Banga,BT-C05,Butanyerera,Matongo,Banga,-3.125,29.6158,,
 BT-C05-Z01-H01,colline,Banga,BT-C05-Z01,Butanyerera,Matongo,Banga,-3.1435,29.6366,,
 BT-C05-Z01-H02,colline,Bihunge,BT-C05-Z01,Butanyerera,Matongo,Banga,-3.1103,29.5974,,
@@ -2465,7 +2465,7 @@ BT-C05-Z11-H08,colline,Mvumvu,BT-C05-Z11,Butanyerera,Matongo,Ruganza,-3.0447,29.
 BT-C05-Z11-H09,colline,Ngoro,BT-C05-Z11,Butanyerera,Matongo,Ruganza,-3.0583,29.5912,,
 BT-C05-Z11-H10,colline,Nyarumanga,BT-C05-Z11,Butanyerera,Matongo,Ruganza,-3.0809,29.5773,,
 BT-C05-Z11-H11,colline,Ruganza,BT-C05-Z11,Butanyerera,Matongo,Ruganza,-3.0545,29.6193,,
-BT-C06,commune,Muhanga,BT,Butanyerera,Muhanga,,-3.0707,29.8088,,
+BT-C06,commune,Muhanga,BT,Butanyerera,Muhanga,,-3.0707,29.8088,222791,2024
 BT-C06-Z01,zone,Bisha,BT-C06,Butanyerera,Muhanga,Bisha,-3.1802,29.7143,,
 BT-C06-Z01-H01,colline,Bisha,BT-C06-Z01,Butanyerera,Muhanga,Bisha,-3.1752,29.7153,,
 BT-C06-Z01-H02,colline,Bishuri,BT-C06-Z01,Butanyerera,Muhanga,Bisha,-3.2135,29.7452,,
@@ -2556,7 +2556,7 @@ BT-C06-Z09-H04,colline,Nyarusange,BT-C06-Z09,Butanyerera,Muhanga,Rango,-3.1101,2
 BT-C06-Z09-H05,colline,Rama,BT-C06-Z09,Butanyerera,Muhanga,Rango,-3.1321,29.735,,
 BT-C06-Z09-H06,colline,Rango,BT-C06-Z09,Butanyerera,Muhanga,Rango,-3.1041,29.7583,,
 BT-C06-Z09-H07,colline,Ruhinga,BT-C06-Z09,Butanyerera,Muhanga,Rango,-3.1218,29.7979,,
-BT-C07,commune,Ngozi,BT,Butanyerera,Ngozi,,-2.8844,29.7755,,
+BT-C07,commune,Ngozi,BT,Butanyerera,Ngozi,,-2.8844,29.7755,316808,2024
 BT-C07-Z01,zone,Buhiga,BT-C07,Butanyerera,Ngozi,Buhiga,-2.9009,29.7825,,
 BT-C07-Z01-H01,colline,Busoro,BT-C07-Z01,Butanyerera,Ngozi,Buhiga,-2.895,29.7829,,
 BT-C07-Z01-H02,colline,Gahwazi,BT-C07-Z01,Butanyerera,Ngozi,Buhiga,-2.9099,29.7938,,
@@ -2661,7 +2661,7 @@ BT-C07-Z12-H02,colline,Butaganda,BT-C07-Z12,Butanyerera,Ngozi,Rwabiriro,-2.8053,
 BT-C07-Z12-H03,colline,Cahi,BT-C07-Z12,Butanyerera,Ngozi,Rwabiriro,-2.7854,29.8333,,
 BT-C07-Z12-H04,colline,Kabataha,BT-C07-Z12,Butanyerera,Ngozi,Rwabiriro,-2.8053,29.8188,,
 BT-C07-Z12-H05,colline,Rwabiriro,BT-C07-Z12,Butanyerera,Ngozi,Rwabiriro,-2.8023,29.8289,,
-BT-C08,commune,Tangara,BT,Butanyerera,Tangara,,-2.9634,30.012,,
+BT-C08,commune,Tangara,BT,Butanyerera,Tangara,,-2.9634,30.012,263764,2024
 BT-C08-Z01,zone,Gasezerwa,BT-C08,Butanyerera,Tangara,Gasezerwa,-2.9125,30.0934,,
 BT-C08-Z01-H01,colline,Cumba,BT-C08-Z01,Butanyerera,Tangara,Gasezerwa,-2.8825,30.122,,
 BT-C08-Z01-H02,colline,Gitaramuka,BT-C08-Z01,Butanyerera,Tangara,Gasezerwa,-2.9417,30.079,,
@@ -2767,7 +2767,7 @@ BT-C08-Z13-H07,colline,Myando,BT-C08-Z13,Butanyerera,Tangara,Tangara,-2.9412,30.
 BT-C08-Z13-H08,colline,Ngendo,BT-C08-Z13,Butanyerera,Tangara,Tangara,-2.9274,29.9992,,
 BT-C08-Z13-H09,colline,Nyakabanda,BT-C08-Z13,Butanyerera,Tangara,Tangara,-2.9275,29.9641,,
 GT,province,Gitega,,Gitega,,,-3.3739,29.8108,2278215,2024
-GT-C01,commune,Bugendana,GT,Gitega,Bugendana,,-3.1997,29.8971,,
+GT-C01,commune,Bugendana,GT,Gitega,Bugendana,,-3.1997,29.8971,229652,2024
 GT-C01-Z01,zone,Bitare,GT-C01,Gitega,Bugendana,Bitare,-3.2515,29.8631,,
 GT-C01-Z01-H01,colline,Bitare,GT-C01-Z01,Gitega,Bugendana,Bitare,-3.2525,29.9016,,
 GT-C01-Z01-H02,colline,Carire,GT-C01-Z01,Gitega,Bugendana,Bitare,-3.2652,29.8544,,
@@ -2818,7 +2818,7 @@ GT-C01-Z07-H04,colline,Kivoga,GT-C01-Z07,Gitega,Bugendana,Rwisabi,-3.0795,29.854
 GT-C01-Z07-H05,colline,Ngoma,GT-C01-Z07,Gitega,Bugendana,Rwisabi,-3.1053,29.8309,,
 GT-C01-Z07-H06,colline,Nzove,GT-C01-Z07,Gitega,Bugendana,Rwisabi,-3.0976,29.8437,,
 GT-C01-Z07-H07,colline,Rurengera,GT-C01-Z07,Gitega,Bugendana,Rwisabi,-3.0752,29.8927,,
-GT-C02,commune,Gishubi,GT,Gitega,Gishubi,,-3.6765,29.8935,,
+GT-C02,commune,Gishubi,GT,Gitega,Gishubi,,-3.6765,29.8935,243533,2024
 GT-C02-Z01,zone,Bukirasazi,GT-C02,Gitega,Gishubi,Bukirasazi,-3.6884,29.949,,
 GT-C02-Z01-H01,colline,Bukirasazi,GT-C02-Z01,Gitega,Gishubi,Bukirasazi,-3.7071,29.9647,,
 GT-C02-Z01-H02,colline,Migano,GT-C02-Z01,Gitega,Gishubi,Bukirasazi,-3.697,29.9573,,
@@ -2935,7 +2935,7 @@ GT-C02-Z15-H03,colline,Ngaruzwa,GT-C02-Z15,Gitega,Gishubi,Ryansoro,-3.6312,29.76
 GT-C02-Z15-H04,colline,Ntunda,GT-C02-Z15,Gitega,Gishubi,Ryansoro,-3.6384,29.7849,,
 GT-C02-Z15-H05,colline,Nyentambwe,GT-C02-Z15,Gitega,Gishubi,Ryansoro,-3.7121,29.7888,,
 GT-C02-Z15-H06,colline,Rusaga,GT-C02-Z15,Gitega,Gishubi,Ryansoro,-3.6639,29.7933,,
-GT-C03,commune,Gitega,GT,Gitega,Gitega,,-3.4962,29.9611,,
+GT-C03,commune,Gitega,GT,Gitega,Gitega,,-3.4962,29.9611,528528,2024
 GT-C03-Z01,zone,Buhevyi,GT-C03,Gitega,Gitega,Buhevyi,-3.5225,30.0441,,
 GT-C03-Z01-H01,colline,Buhoro,GT-C03-Z01,Gitega,Gitega,Buhevyi,-3.511,30.0501,,
 GT-C03-Z01-H02,colline,Kagoma,GT-C03-Z01,Gitega,Gitega,Buhevyi,-3.5443,30.0231,,
@@ -3074,7 +3074,7 @@ GT-C03-Z14-H10,colline,Quartier Rutegama,GT-C03-Z14,Gitega,Gitega,Rutegama,-3.40
 GT-C03-Z14-H11,colline,Quartier Songa,GT-C03-Z14,Gitega,Gitega,Rutegama,-3.474,29.9596,,
 GT-C03-Z14-H12,colline,Quartier Zege,GT-C03-Z14,Gitega,Gitega,Rutegama,-3.4059,29.9227,,
 GT-C03-Z14-H13,colline,Rubamvyi,GT-C03-Z14,Gitega,Gitega,Rutegama,-3.4861,30.0,,
-GT-C04,commune,Karusi,GT,Gitega,Karusi,,-3.0959,30.1735,,
+GT-C04,commune,Karusi,GT,Gitega,Karusi,,-3.0959,30.1735,377638,2024
 GT-C04-Z01,zone,Bugenyuzi,GT-C04,Gitega,Karusi,Bugenyuzi,-3.0776,30.0992,,
 GT-C04-Z01-H01,colline,Bugenyuzi,GT-C04-Z01,Gitega,Karusi,Bugenyuzi,-3.0929,30.058,,
 GT-C04-Z01-H02,colline,Canzikiro,GT-C04-Z01,Gitega,Karusi,Bugenyuzi,-3.0899,30.1075,,
@@ -3189,7 +3189,7 @@ GT-C04-Z16-H04,colline,Rugazi,GT-C04-Z16,Gitega,Karusi,Rugazi,-3.0389,30.0482,,
 GT-C04-Z16-H05,colline,Rusengo,GT-C04-Z16,Gitega,Karusi,Rugazi,-3.0459,30.0752,,
 GT-C04-Z16-H06,colline,Tambi,GT-C04-Z16,Gitega,Karusi,Rugazi,-3.0815,30.0308,,
 GT-C04-Z16-H07,colline,Munyinya,GT-C04-Z16,Gitega,Karusi,Rugazi,-3.0187,30.0513,,
-GT-C05,commune,Kiganda,GT,Gitega,Kiganda,,-3.3095,29.7083,,
+GT-C05,commune,Kiganda,GT,Gitega,Kiganda,,-3.3095,29.7083,149522,2024
 GT-C05-Z01,zone,Buhangura,GT-C05,Gitega,Kiganda,Buhangura,-3.2643,29.7359,,
 GT-C05-Z01-H01,colline,Buhangura,GT-C05-Z01,Gitega,Kiganda,Buhangura,-3.2529,29.7321,,
 GT-C05-Z01-H02,colline,Burenza,GT-C05-Z01,Gitega,Kiganda,Buhangura,-3.2679,29.757,,
@@ -3247,7 +3247,7 @@ GT-C05-Z08-H09,colline,Nyarunazi,GT-C05-Z08,Gitega,Kiganda,Rutegama,-3.2926,29.7
 GT-C05-Z08-H10,colline,Rutegama,GT-C05-Z08,Gitega,Kiganda,Rutegama,-3.3142,29.7622,,
 GT-C05-Z08-H11,colline,Quartier Buryohe,GT-C05-Z08,Gitega,Kiganda,Rutegama,-3.306,29.7444,,
 GT-C05-Z08-H12,colline,Quartier Gasange,GT-C05-Z08,Gitega,Kiganda,Rutegama,-3.3072,29.7503,,
-GT-C06,commune,Muramvya,GT,Gitega,Muramvya,,-3.2667,29.6146,,
+GT-C06,commune,Muramvya,GT,Gitega,Muramvya,,-3.2667,29.6146,171010,2024
 GT-C06-Z01,zone,Bugarama,GT-C06,Gitega,Muramvya,Bugarama,-3.2779,29.5693,,
 GT-C06-Z01-H01,colline,Busimba,GT-C06-Z01,Gitega,Muramvya,Bugarama,-3.2573,29.587,,
 GT-C06-Z01-H02,colline,Kibogoye,GT-C06-Z01,Gitega,Muramvya,Bugarama,-3.2488,29.5681,,
@@ -3300,7 +3300,7 @@ GT-C06-Z07-H03,colline,Mubira,GT-C06-Z07,Gitega,Muramvya,Shombo,-3.3277,29.6274,
 GT-C06-Z07-H04,colline,Remera,GT-C06-Z07,Gitega,Muramvya,Shombo,-3.328,29.601,,
 GT-C06-Z07-H05,colline,Ruhinga,GT-C06-Z07,Gitega,Muramvya,Shombo,-3.3495,29.6001,,
 GT-C06-Z07-H06,colline,Shombo,GT-C06-Z07,Gitega,Muramvya,Shombo,-3.3615,29.6235,,
-GT-C07,commune,Mwaro,GT,Gitega,Mwaro,,-3.5831,29.6955,,
+GT-C07,commune,Mwaro,GT,Gitega,Mwaro,,-3.5831,29.6955,149190,2024
 GT-C07-Z01,zone,Bisoro,GT-C07,Gitega,Mwaro,Bisoro,-3.6578,29.6983,,
 GT-C07-Z01-H01,colline,Buburu,GT-C07-Z01,Gitega,Mwaro,Bisoro,-3.6837,29.6998,,
 GT-C07-Z01-H02,colline,Gitaramuka,GT-C07-Z01,Gitega,Mwaro,Bisoro,-3.6376,29.7063,,
@@ -3378,7 +3378,7 @@ GT-C07-Z10-H01,colline,Kirika,GT-C07-Z10,Gitega,Mwaro,Rorero,-3.5857,29.7115,,
 GT-C07-Z10-H02,colline,Kivoga,GT-C07-Z10,Gitega,Mwaro,Rorero,-3.596,29.6918,,
 GT-C07-Z10-H03,colline,Mashunzi,GT-C07-Z10,Gitega,Mwaro,Rorero,-3.6168,29.6945,,
 GT-C07-Z10-H04,colline,Munanira,GT-C07-Z10,Gitega,Mwaro,Rorero,-3.6324,29.6669,,
-GT-C08,commune,Nyabihanga,GT,Gitega,Nyabihanga,,-3.4131,29.764,,
+GT-C08,commune,Nyabihanga,GT,Gitega,Nyabihanga,,-3.4131,29.764,175208,2024
 GT-C08-Z01,zone,Fota,GT-C08,Gitega,Nyabihanga,Fota,-3.4425,29.7097,,
 GT-C08-Z01-H01,colline,Fota,GT-C08-Z01,Gitega,Nyabihanga,Fota,-3.4493,29.704,,
 GT-C08-Z01-H02,colline,Gahondo,GT-C08-Z01,Gitega,Nyabihanga,Fota,-3.4323,29.671,,
@@ -3464,7 +3464,7 @@ GT-C08-Z12-H02,colline,Mahonda,GT-C08-Z12,Gitega,Nyabihanga,Yanza,-3.4087,29.611
 GT-C08-Z12-H03,colline,Murambi,GT-C08-Z12,Gitega,Nyabihanga,Yanza,-3.3963,29.6311,,
 GT-C08-Z12-H04,colline,Namande,GT-C08-Z12,Gitega,Nyabihanga,Yanza,-3.3758,29.6105,,
 GT-C08-Z12-H05,colline,Rucunda,GT-C08-Z12,Gitega,Nyabihanga,Yanza,-3.3742,29.5917,,
-GT-C09,commune,Shombo,GT,Gitega,Shombo,,-3.2188,30.0982,,
+GT-C09,commune,Shombo,GT,Gitega,Shombo,,-3.2188,30.0982,253934,2024
 GT-C09-Z01,zone,Gatonde,GT-C09,Gitega,Shombo,Gatonde,-3.2584,30.1848,,
 GT-C09-Z01-H01,colline,Gatonde,GT-C09-Z01,Gitega,Shombo,Gatonde,-3.2595,30.1792,,
 GT-C09-Z01-H02,colline,Gitibu,GT-C09-Z01,Gitega,Shombo,Gatonde,-3.2965,30.1599,,

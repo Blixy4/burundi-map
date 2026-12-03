@@ -64,6 +64,8 @@ class Area {
     required this.center,
     required List<dynamic> boundary,
     this.parent,
+    this.population,
+    this.populationYear,
   }) : _boundary = boundary;
 
   /// Project id such as `BH`, `BH-C01`, `BH-C01-Z01` or `BH-C01-Z01-H01`.
@@ -76,6 +78,13 @@ class Area {
 
   /// The area one level up, or null for a province.
   final Area? parent;
+
+  /// 2024 census population (preliminary). Known for provinces and communes,
+  /// null for zones and collines.
+  final int? population;
+
+  /// The census year of [population].
+  final int? populationYear;
 
   /// The areas one level down. Empty for a colline.
   final List<Area> children = <Area>[];
@@ -153,7 +162,7 @@ class Area {
   String toString() => '$id $name';
 }
 
-/// A province. Adds the capital and the 2024 census population.
+/// A province. Adds the capital.
 class Province extends Area {
   Province._({
     required super.id,
@@ -161,13 +170,11 @@ class Province extends Area {
     required super.center,
     required super.boundary,
     required this.capital,
-    required this.population,
-    required this.populationYear,
+    super.population,
+    super.populationYear,
   }) : super._(level: AreaLevel.province);
 
   final String? capital;
-  final int? population;
-  final int? populationYear;
 }
 
 /// All of Burundi's administrative areas, loaded from `burundi-geo.json`.
@@ -201,6 +208,8 @@ class BurundiGeo {
     }
 
     Area build(Map<String, dynamic> m, AreaLevel level, Area? parent) {
+      final stats = m['stats'] as Map<String, dynamic>?;
+      final pop = stats?['population'] as Map<String, dynamic>?;
       final a = Area._(
         id: m['id'] as String,
         name: m['name'] as String,
@@ -208,6 +217,8 @@ class BurundiGeo {
         center: centerOf(m),
         boundary: m['boundary'] as List<dynamic>,
         parent: parent,
+        population: (pop?['value'] as num?)?.toInt(),
+        populationYear: (pop?['year'] as num?)?.toInt(),
       );
       register(a);
       return a;

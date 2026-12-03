@@ -26,6 +26,14 @@ void main() {
         12332788);
   });
 
+  test('commune population', () {
+    final communes = geo.all.where((a) => a.level == AreaLevel.commune);
+    expect(communes.every((c) => c.population != null), isTrue);
+    expect(geo.byId('BJ-C10')!.population, 927907);
+    expect(geo.byId('BH-C01-Z01')!.population, isNull);
+    expect(communes.fold<int>(0, (sum, c) => sum + c.population!), 12332788);
+  });
+
   test('find and search', () {
     expect(geo.find('mukaza', level: AreaLevel.commune).single.id, 'BJ-C09');
     expect(geo.find('BH-C01-Z01').single.name, 'Bisinde');

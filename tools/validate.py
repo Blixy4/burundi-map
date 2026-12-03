@@ -84,6 +84,15 @@ def main():
             bad("%s: population needs integer value and year" % p["id"])
         else:
             total_pop += pop["value"]
+            commune_sum = 0
+            for c in communes:
+                cp = c.get("stats", {}).get("population", {})
+                if not isinstance(cp.get("value"), int) or not isinstance(cp.get("year"), int):
+                    bad("%s: commune population needs integer value and year" % c["id"])
+                else:
+                    commune_sum += cp["value"]
+            if commune_sum != pop["value"]:
+                bad("%s: communes add up to %d, province says %d" % (p["id"], commune_sum, pop["value"]))
 
     for level, expected in (("province", 5), ("commune", 42), ("zone", 451), ("colline", 3044)):
         if counts[level] != expected:

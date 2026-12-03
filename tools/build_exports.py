@@ -53,10 +53,10 @@ def build_geojson(data):
         }
         if level == "province":
             props["capital"] = node.get("capital")
-            pop = node.get("stats", {}).get("population")
-            if pop:
-                props["population"] = pop["value"]
-                props["population_year"] = pop["year"]
+        pop = node.get("stats", {}).get("population")
+        if pop:
+            props["population"] = pop["value"]
+            props["population_year"] = pop["year"]
         features.append(
             {
                 "type": "Feature",
@@ -99,7 +99,7 @@ def build_geojson(data):
 def build_csv_rows(data):
     rows = []
     for level, node, parents in walk(data):
-        pop = node.get("stats", {}).get("population") if level == "province" else None
+        pop = node.get("stats", {}).get("population")
         rows.append(
             {
                 "id": node["id"],

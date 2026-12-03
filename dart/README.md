@@ -1,6 +1,6 @@
 # burundi_geo
 
-Burundi's provinces, communes, zones and collines for Dart and Flutter, with the 2024 population per province and a point lookup: give it a GPS position and it returns the colline, zone, commune and province that hold it.
+Burundi's provinces, communes, zones and collines for Dart and Flutter, with the 2024 population per province and commune and a point lookup: give it a GPS position and it returns the colline, zone, commune and province that hold it.
 
 Data and licence: see the [burundi-map](https://github.com/Blixy4/burundi-map) repository. Created and maintained by [Blixy4](https://github.com/Blixy4).
 
@@ -12,6 +12,7 @@ import 'package:burundi_geo/burundi_geo.dart';
 final geo = await BurundiGeo.fetch();           // downloads burundi-geo.json from GitHub
 
 geo.provinces.first.population;                  // 2052261
+geo.byId('BJ-C10')!.population;                  // 927907 (commune Ntahangwa)
 geo.find('Gitega', level: AreaLevel.province);   // the province, not the commune
 geo.byId('GT-C03')!.children;                    // zones of Gitega commune
 geo.search('bisinde');                           // every area with that name

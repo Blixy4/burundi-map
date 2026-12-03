@@ -1,0 +1,29 @@
+name: Check data
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate the data files
+        run: python tools/validate.py
+      - name: Run the tests
+        run: python -m unittest discover tests
+      - name: Check that the exports are up to date
+        run: |
+          python tools/build_exports.py
+          git diff --exit-code -- burundi-geo.geojson burundi-geo.csv former-areas.json
+      - name: Smoke test the command line tool
+        run: |
+          python burundi.py provinces
+          python burundi.py locate -3.3822 29.3644
+          python burundi.py locate -cl Mwimbiro
+          python burundi.py near -3.3822 29.3644 -n 3
+          python burundi.py stats
