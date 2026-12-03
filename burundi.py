@@ -969,7 +969,7 @@ examples:
   burundi-m locate Nyanza                 asks which Nyanza you mean
   burundi-m locate -c Nyanza              only the commune
   burundi-m locate -cl Mwimbiro           only collines
-  burundi-m locate Mukungu --in Nyanza    only places inside Nyanza
+  burundi-m locate Mukungu --in BR-C05     only places inside the commune Nyanza
   burundi-m locate -c Nyanza -f           also the former communes it replaces
   burundi-m locate -c Nyanza -l           list what it contains
   burundi-m locate -c Nyanza -t --depth 1 draw a tree, one level deep
@@ -983,7 +983,7 @@ levels: provinces, communes, zones, collines, quartiers
 examples:
   burundi-m list provinces --sort population
   burundi-m list communes
-  burundi-m list zones --in Nyanza
+  burundi-m list zones --in BR-C05
   burundi-m list collines --in BR-C05-Z10
   burundi-m list quartiers --count
 """,

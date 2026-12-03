@@ -8,6 +8,7 @@ burundi.py              command-line tool and Python module
 burundi.mjs             JavaScript module
 dart/                   Dart package
 tools/build_exports.py  rebuilds burundi-geo.geojson, burundi-geo.csv, former-areas.json
+tools/build_images.py   rebuilds the SVG pictures in docs/images (maps and CLI examples)
 tools/validate.py       checks every data file
 tools/former-source.json  input for former-areas.json
 tests/test_burundi.py   tests for the command line and module
@@ -21,6 +22,7 @@ Run from the repository root.
 ```
 python tools/validate.py              # check the data
 python tools/build_exports.py         # rebuild the three generated files
+python tools/build_images.py          # rebuild docs/images (rerun after data or CLI output changes)
 python -m unittest discover tests     # run the tests
 cd dart && dart analyze && dart test  # check the Dart package
 ```

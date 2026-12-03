@@ -15,10 +15,10 @@
 ## Install
 
 ```
-pip install git+https://github.com/Blixy4/burundi-map
+pip install burundi-m
 ```
 
-Or download the repository and run `pip install .` from its folder. Without installing, run `python burundi.py` from the repository folder instead.
+This installs from [PyPI](https://pypi.org/project/burundi-m/). To get the newest code instead, use `pip install git+https://github.com/Blixy4/burundi-map`. Or download the repository and run `pip install .` from its folder. Without installing, run `python burundi.py` from the repository folder instead.
 
 After changing the code, reinstall with `pip install . --force-reinstall --no-deps`.
 
@@ -141,7 +141,7 @@ The card always has `id`, `in` (the parents), `center` and `map`. Provinces add 
 `-l` lists the direct children and `-t` draws the whole subtree:
 
 ```
-$ burundi-m locate -z Mukungu --in Nyanza -t
+$ burundi-m locate -z Mukungu --in BR-C05 -t
 Mukungu [BR-C05-Z10]
 ├── Mukimba [BR-C05-Z10-H01]
 ├── Mukungu [BR-C05-Z10-H02]
